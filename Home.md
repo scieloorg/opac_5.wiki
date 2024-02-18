@@ -87,7 +87,7 @@ cd opac_br
 Dentro da pasta, utilize o mongorestore para recuperar o banco de dados:
 
 ```console
-mongorestore --host=localhost --port=27017 -d=opac --dir .
+mongorestore --host=localhost --port=27017 -db=opac --dir .
 ```
 
 ## Instalação do mongorestore
