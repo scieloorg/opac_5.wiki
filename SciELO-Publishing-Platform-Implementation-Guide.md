@@ -157,26 +157,31 @@ docker-compose -f docker-compose.yml up -d
 ```
 
 9. Configure nginx
-10. After uploading the services, you can access the application via the configured address in nginx as the web server.
 
-Create user account for administrative area
-1. Access the para container in command line mode
+After uploading the services, you can access the application via the configured address in nginx as the web server.
+
+10. Create user account for administrative area
+
+Access the para container in command line mode
 
 ```console
 docker exec -ti opac_webapp_prod sh
 ```
-2. Reset the database 
+
+Reset the database 
 ```console
 flask --app=opac/app.py reset_dbsql
 ```
 
-3. Reset the database 
+
+Create a super user 
 ```console
 flask --app=opac/app.py create_superuser
 ```
 
-4. Access the restricted area http://<IP>:8000/admin
-5. Create a user with an impersonal email address to update the website's content. This information will be requested when configuring the Upload application.
+Access the restricted area http://localhost:8000/admin or the address configured in Nginx.
+
+Create a user with an impersonal email address to update the website's content. This information will be requested when configuring the Upload application.
 
 
 # Upload application
@@ -224,35 +229,48 @@ sudo chmod 775 -R .
 
 
 ## MinIO configuration
-9. Create the file corresponding to .envs/.production/.minio, completing the variables
+**MinIO** is a web application to store image, pdf, xml and other files in the cloud.
+
+1. Create the file corresponding to .envs/.production/.minio, completing the variables
 
 ```
 MINIO_ROOT_USER=
 MINIO_ROOT_PASSWORD=
 ```
 
+2. Create the access keys for the Restful API. To do it, go to http://localhost:9001, enter the user and password configured in the .envs/.production/.minio file. The access keys will be used to configure the Upload application.
+
+<img alt="image" src="https://github.com/scieloorg/opac_5/assets/505143/b007bc03-3442-449c-a8a5-873b30b23ee6">
+
+Figure 3.Configuring access keys in Minio version/minio:RELEASE.2022-09-17T00-09-45Z
+
+<img width="452" alt="image" src="https://github.com/scieloorg/opac_5/assets/505143/e98976ae-cb01-4f6e-877e-27d5e6c396b6">
+
+Figure 4. Configuring access keys in Latest version (not working yet)
+
 ## E-mail service configuration
-10. Create the file .envs/.production/.django, using as a model https://github.com/scieloorg/scms-upload/blob/main/.envs/.production/.django, and completing the variables in the `EMAIL section`
+Create the file .envs/.production/.django, using as a model https://github.com/scieloorg/scms-upload/blob/main/.envs/.production/.django, and completing the variables in the `EMAIL section`
 
 
 ## Database configuration
-11. Create the file .envs/.production/.postgres, using as a model https://github.com/scieloorg/scms-upload/blob/main/.envs/.production/.postgres
+Create the file .envs/.production/.postgres, using as a model https://github.com/scieloorg/scms-upload/blob/main/.envs/.production/.postgres
 
 ## Building the Upload application
 
-12. Inside the upload folder, execute the following command to start the application using Docker and docker-compose, this command will upload the Upload application services: 
+Inside the upload folder, execute the following command to start the application using Docker and docker-compose, this command will upload the Upload application services: 
 ```console
 docker login
 make build compose=production.yml
 ```
 
 ## Create tables in the database
-1. Create the tables in the databases
+Create the tables in the databases
 ```console
 make django_migrate compose=production.yml
 ```
 ## Create user account for administrative area
-1. Create the administrator user in the database: 
+
+Create the administrator user in the database: 
 ```console
 make django_createsuperuser compose=production.yml
 ```
@@ -264,95 +282,103 @@ make up compose=production.yml
 ## Configuring Nginx
 
 Configure the web server according to the sections on Configuring Nginx
-Access the application
-13. Access the address configured on the web server: http://<IP>:8000
+Access the application. 
 
-Minio 
-This application is for storing image, pdf, xml etc. files in the cloud.
-In Minio you need to create the access keys for the Restful API. To do this, go to http://localhost:9001, enter the user and password configured in the .envs/.production/.minio file. The access keys will be used to configure the Upload application.
 
-Minio version/minio:RELEASE.2022-09-17T00-09-45Z
- 
+## Acess the upload.scielo.xxx
+Access the address configured on the web server: http://localhost:8000 or the address configured in Nginx.
 
-Latest version (not working yet)
- 
 
-Configuring the Upload application
+## Configuring the Upload application
 
-1. Create a collection by going to Collections -> Collections in the menu:
-a.  
-b. Fill in the collection acronym, e.g., scl, mex, chl, cri, cub etc. Consult https://articlemeta.scielo.org/api/v1/collection/identifiers/ (acron value)
+<img width="185" alt="image" src="https://github.com/scieloorg/opac_5/assets/505143/dde50887-cc1d-43dd-9bf5-bd0093f0f651">
 
-2. Go to the New Websites Configurations menu
+Figure 5. Menu
 
-a. Fill in the SciELO website configuration data
-i. Collection: collection, record just created in the previous step
-ii. Website URL: domain of the new website (QA or public website)
-iii. Purpose: selects between QA site or public website 
-iv. Article API URL: URL to the website's API for depositing articles 
-v.         Issue API URL:  URL to the website's API for depositing issues
-vi. Journal API URL:  URL to the website's API for depositing journals
-vii. Get token API URL: URL to get authorization token for website API 
-viii. Api username: Username to obtain token (Must be created by the public website's administrative area (opac_5))
-ix. Api password: User password to obtain token
- 
+### Collections
+
+1. Create a collection by going to Collections > Collections in the menu:
+
+2. Fill in the collection acronym, e.g., scl, mex, chl, cri, cub etc. Consult https://articlemeta.scielo.org/api/v1/collection/identifiers/ (acron value)
+
+### Websites
+
+1. Go to the New Websites Configurations menu.
+
+2. Fill in the SciELO website configuration data
+- Collection: collection, record just created in the previous step
+- Website URL: domain of the new website (QA or public website)
+- Purpose: selects between QA site or public website 
+- Article API URL: URL to the website's API for depositing articles 
+- Issue API URL:  URL to the website's API for depositing issues
+- Journal API URL:  URL to the website's API for depositing journals
+- Get token API URL: URL to get authorization token for website API 
+- Api username: Username to obtain token (Must be created by the public website's administrative area (opac_5))
+- Api password: User password to obtain token
+
+
 Example values for the New Websites Configurations fields:
 
-Website URL: "http://qa.scielo.xxx",
-Purpose: "QA",
-Article API URL: "http://qa.scielo.xxx/api/v1/article",
-Issue API URL: "http://qa.scielo.xxx/api/v1/issue",
-Journal API URL: "http://qa.scielo.xxx/api/v1/journal",
-Get token API URL: "http://qa.scielo.xxx/api/v1/auth",
-Api username: "api@scielo.xxx",
-Api password: "api",
-enabled: false
+```
+- Collection: cri
+- Website URL: "http://qa.scielo.xxx"
+- Purpose: "QA"
+- Article API URL: "http://qa.scielo.xxx/api/v1/article"
+- Issue API URL: "http://qa.scielo.xxx/api/v1/issue"
+- Journal API URL: "http://qa.scielo.xxx/api/v1/journal"
+- Get token API URL: "http://qa.scielo.xxx/api/v1/auth"
+- Api username: "api@scielo.xxx"
+- Api password: "api"
+- enabled: false
+```
 
-3. Go to the Files Storage (MinIO) settings menu 
-a. Fill in the Files Storage configuration data
-i. Name: your name
-ii. Host: Name for the File storage or the IP. However, if MinIO is as a service in the container stack, complete with minio:9000
-iii. Bucket root: Bucket name, e.g., scielo
-iv. Bucket app subdir: Subfolder for the bucket, e.g., website
-v. Access key: Access key for File Storage  (created according to Minio’s procedure)
-vi. Secret key: Secret key for File Storage (created according to Minio’s procedure)
+### Files Storage (MinIO)
 
-4. Go to the Classic website configurations menu
-a. Map each of the classic website folders mentioned below
-b. Fill in the Website configuration data
-i. Collection: Name of the collection 
-ii. Title path: Website path to Title (/scielo_www/new_platform/bases_for_upload/title.id)
-iii. Issue path: Website path to Issue (/scielo_www/new_platform/bases_for_upload/issue.id)
-iv. Serial path: Website path to Serial (/scielo_www/new_platform/bases_for_upload/serial)
-v. Cisis path: Website path to Cisis (this will become unnecessary with the existence of .id files)
-vi. Bases work path: Website path to the Bases folder (/scielo_www/new_platform/bases_for_upload/bases-work)
-vii. Bases pdf path: Website path to the PDF folder (/scielo_www/bases/pdf)
-viii. Bases translation path: Website path to the translation folder (/scielo_www/bases/translation)
-ix. Bases XML path: Website path to the XML folder (/scielo_www/bases/xml)
-x. Htdocs img revistas path: Website path to images (/scielo_www/htdocs/img/revistas)
+1. Go to the Files Storage (MinIO) settings menu 
 
-5. Access the Pid Provider config menu
-a. Fill in the configuration data for the Pid Provider to be supplied for each collection and the specific user 
-i. XML Post URI: URL for sending XML
-ii. Get Token URI: URL to obtain the token
-iii. API Username: API user
-iv. API Password: API password
+2. Fill in the Files Storage configuration data
+- Name: Give a name to identify this minio website
+- URL: However, if MinIO is as a service in the container stack, complete with minio:9000
+- Bucket root: Bucket name, e.g., scielo
+- Bucket app subdir: Subfolder for the bucket, e.g., website
+- Access key: Access key for File Storage  (created according to Minio’s procedure)
+- Secret key: Secret key for File Storage (created according to Minio’s procedure)
 
-6. Once everything is set up, create the tasks that will carry out the migration:
-a. Go to the menu item Task -> Periodic Tasks
-b. Click on Add Periodic task 
-c. Create a task called Start Bigbang (initial configuration)
-d. The task name field must contain the value: bigbang.tasks.task_start 
-e. Add a schedule in the field: Crontab Schedule
-f. In the Keyword Arguments field, add the value: {"enable": false}. With this value, the tasks have to be executed manually. With {"enable": true}, the tasks are expected to run automatically at the scheduled time. Initially we'll start with {"enable": false}
+### Classic website configuration
+
+1. Go to the Classic website configurations menu
+2. Map each of the classic website folders mentioned below
+3. Fill in the Website configuration data
+- Collection: Name of the collection 
+- Title path: Website path to Title (/scielo_www/new_platform/bases_for_upload/title.id)
+- Issue path: Website path to Issue (/scielo_www/new_platform/bases_for_upload/issue.id)
+- Serial path: Website path to Serial (/scielo_www/new_platform/bases_for_upload/serial)
+- Cisis path: Website path to Cisis (this will become unnecessary with the existence of .id files)
+- Bases work path: Website path to the Bases folder (/scielo_www/new_platform/bases_for_upload/bases-work)
+- Bases pdf path: Website path to the PDF folder (/scielo_www/bases/pdf)
+- Bases translation path: Website path to the translation folder (/scielo_www/bases/translation)
+- Bases XML path: Website path to the XML folder (/scielo_www/bases/xml)
+- Htdocs img revistas path: Website path to images (/scielo_www/htdocs/img/revistas)
+
+**Note:** The `*.id` files are the databases files from classic website which were converted from `*.mst` and `*.xrf` files.
+
+
+## Pid Provider configuration
+1. Access the Pid Provider config menu
+2. Fill in the configuration data for the Pid Provider to be supplied for each collection and the specific user 
+- XML Post URI: URL for sending XML. `http://core.scielo.org/api/v2/pid/pid_provider/`
+- Get Token URI: URL to obtain the token. `http://core.scielo.org/api/v2/auth/token/`
+- API Username: API user. We will provide an username and password, by providing an impersonal e-mail
+- API Password: API password
+
 
 ## Monitoring container executions
 
 ```console
-docker logs upload_production_celeryworker -f –tail 200
+docker logs container_name -f –tail 200
 ```
 
-This command can be applied to all containers:
+This command can be applied to all container names:
 - upload_production_celerybeat
 - upload_production_celeryworker
 - upload_production_django
@@ -361,189 +387,219 @@ This command can be applied to all containers:
 - upload_production_postgres
 - upload_production_redis
 
+
+## Start task
+
+Once everything is set up, create the start task which will create all the tasks that will carry out the migration and publication:
+1. Go to the menu item Task > Periodic Tasks
+2. Click on Add Periodic task 
+3. Create a task called Start
+3. The task name field must contain the value: bigbang.tasks.task_start 
+4. Add a schedule in the field: Crontab Schedule
+5. In the Keyword Arguments field, add the value: `{"enable": false}`. With this value, the tasks have to be executed manually. With `{"enable": true}`, the tasks are expected to run automatically at the scheduled time. Initially we'll use `{"enable": false}`
+6. Click on "Run" button, to execute the start task and get all the tasks created
+
+
 ## Execution of migration and publication tasks
-Go to Tasks > Periodic Tasks
-Perform the tasks in the sequence indicated in this document:
+1. Go to Tasks > Periodic Tasks
+2. Perform the tasks in the sequence indicated in this document:
 
 ### migrate_title_databases task
-Dependency: access to classic website database folders
-Objective: to obtain the journal records from the classic website database and insert them into the new system 
-Follow-up: Consult the logs of the celeryworker container
-Result:
-Consult the Migration > Migrated Journals menu
-Consult the Processing menu > Journal Proc
-Check the columns and status filters 
-Check the Result tab
-Check that all the migration steps have been recorded.
-Scroll to the bottom of the page to see the result of the last operation.
-Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
+- Dependency: access to classic website database folders
+- Objective: to obtain the journal records from the classic website database and insert them into the new system 
+- Follow-up: Consult the logs of the celeryworker container
+
+#### Result:
+* Consult the Migration > Migrated Journals menu
+* Consult the Processing menu > Journal Proc
+* Check the columns and status filters 
+* Check the Result tab
+* Check that all the migration steps have been recorded.
+* Scroll to the bottom of the page to see the result of the last operation.
+* Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
 **Note:** in all listings, the column headings can be clicked to reorder the list by column.
 
 ### migrate_issue_databases task
-Dependency: access to the classic website's base folders
-Objective: to obtain the issue records from the classic website database and insert them into the new system 
-Follow-up: Consult the logs of the celeryworker container
-Result:
-Consult the Migration > Migrated Issues menu
-Go to Processing menu > Issue Proc
-Check the columns and status filters 
-Check the Result tab
-Check that all the migration steps have been recorded.
-Scroll to the bottom of the page to see the result of the last operation.
-Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
+- Dependency: access to the classic website's base folders
+- Objective: to obtain the issue records from the classic website database and insert them into the new system 
+- Follow-up: Consult the logs of the celeryworker container
+
+#### Result:
+* Consult the Migration > Migrated Issues menu
+* Go to Processing menu > Issue Proc
+* Check the columns and status filters 
+* Check the Result tab
+* Check that all the migration steps have been recorded.
+* Scroll to the bottom of the page to see the result of the last operation.
+* Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
 **Note:** in all listings, the column headings can be clicked to reorder the list by column.
 
 ### create_or_update_journals task
-Dependency: migrate_title_databases task successfully completed
-Objective: to create the records with journal data from the migrated data
+- Dependency: migrate_title_databases task successfully completed
+- Objective: to create the records with journal data from the migrated data
 Follow-up: Consult the logs of the celeryworker container
-Result:
-Consult the Journals > Journals menu
-Consult the Processing menu > Journal Proc
-Check the columns and status filters 
-Check the Result tab
-Check that all the migration steps have been recorded.
-Scroll to the bottom of the page to see the result of the last operation.
-Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
+
+#### Result:
+- Consult the Journals > Journals menu
+* Consult the Processing menu > Journal Proc
+* Check the columns and status filters 
+* Check the Result tab
+* Check that all the migration steps have been recorded.
+* Scroll to the bottom of the page to see the result of the last operation.
+* Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail * reporting the problem.
 **Note:** in all listings, the column headings can be clicked to reorder the list by column.
 
 ### create_or_update_issues task
-Dependency: migrate_issue_databases task successfully completed
-Objective: to create the records with issue data from the migrated data
+- Dependency: migrate_issue_databases task successfully completed
+- Objective: to create the records with issue data from the migrated data
 Follow-up: Consult the logs of the celeryworker container
-Result:
-Go to the Issues > Issues menu
-Go to the Processing menu > Issue Proc
-Check the columns and status filters 
-Check the Result tab
-Check that all the migration steps have been recorded.
-Scroll to the bottom of the page to see the result of the last operation.
-Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
+
+#### Result:
+- Go to the Issues > Issues menu
+* Go to the Processing menu > Issue Proc
+* Check the columns and status filters 
+* Check the Result tab
+* Check that all the migration steps have been recorded.
+* Scroll to the bottom of the page to see the result of the last operation.
+* Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail * reporting the problem.
 **Note:** in all listings, the column headings can be clicked to reorder the list by column.
 
 ### publish_journals task
-Dependency: create_or_update_journals task successfully completed
-Objective: Publish journal data on the quality assurance (QA) website
+- Dependency: create_or_update_journals task successfully completed
+- Objective: Publish journal data on the quality assurance (QA) website
 Interaction: new website
-Follow-up: Consult the logs of the celeryworker container
-Result:
-Consult the quality assurance (QA) website
-Go to Processing menu > Journal Proc
-Check the columns and status filters 
-Check the Result tab
-Check that all the migration steps have been recorded.
-Scroll to the bottom of the page to see the result of the last operation.
-Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
+- Follow-up: Consult the logs of the celeryworker container
+
+#### Result:
+* Consult the quality assurance (QA) website
+* Go to Processing menu > Journal Proc
+* Check the columns and status filters 
+* Check the Result tab
+* Check that all the migration steps have been recorded.
+* Scroll to the bottom of the page to see the result of the last operation.
+* Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
 **Note:** in all listings, the column headings can be clicked to reorder the list by column.
 
 ### publish_issues task
-Dependency:  create_or_update_issues task successfully completed 
-Goal: Publish issue data on the quality assurance (QA) website
+- Dependency:  create_or_update_issues task successfully completed 
+- Goal: Publish issue data on the quality assurance (QA) website
 Interaction: new website
-Follow-up: Consult the logs of the celeryworker container
-Result:
-Consult the quality assurance (QA) website
-Go to the Processing menu > Issue Proc
-Check the columns and status filters 
-See the Result tab
-Check that all the migration steps have been recorded.
-Scroll to the bottom of the page to see the result of the last operation.
-Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
+- Follow-up: Consult the logs of the celeryworker container
+
+#### Result:
+* Consult the quality assurance (QA) website
+* Go to the Processing menu > Issue Proc
+* Check the columns and status filters 
+* See the Result tab
+* Check that all the migration steps have been recorded.
+* Scroll to the bottom of the page to see the result of the last operation.
+* Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
 **Note:** in all listings, the column headings can be clicked to reorder the list by column.
  
 ### task_migrate_document_records task
-Dependency: create_or_update_issues task successfully completed and access to the folders on the classic website
-Objective: Obtain the article records from the classic website and store them in the new system 
-Follow-up: Consult the logs of the celeryworker container
-Result:
-Consult the Migration > Migrated Article menu
-Although the migrated content of this task belongs to the articles, the status record is made in Issue Processing because the content is located in the issue folders.
-Go to the Processing menu > Issue Proc
-Check the columns and status filters 
-Go to the Result tab
-Check that all the migration steps have been recorded.
-Scroll to the bottom of the page to see the result of the last operation.
-Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
+- Dependency: create_or_update_issues task successfully completed and access to the folders on the classic website
+- Objective: Obtain the article records from the classic website and store them in the new system 
+- Follow-up: Consult the logs of the celeryworker container
+
+#### Result:
+
+* Consult the Migration > Migrated Article menu
+* Although the migrated content of this task belongs to the articles, the status record is made in Issue Processing because the content is located in the issue folders.
+* Go to the Processing menu > Issue Proc
+* Check the columns and status filters 
+* Go to the Result tab
+* Check that all the migration steps have been recorded.
+* Scroll to the bottom of the page to see the result of the last operation.
+* Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
 **Note:** in all listings, the column headings can be clicked to reorder the list by column.
 
 ### task_migrate_document_files task
-Dependency: create_or_update_issues task successfully completed and access to the folders of the classic website
-Objective: Obtain the article files (pdf, xml, translation, img/reviews) from the classic website and store them in the new system. 
-Follow-up: Consult the logs of the celeryworker container
-Result:
-Consult the Migration > Migrated Files menu
-Although the migrated content of this task belongs to the articles, the status record is made in Issue Processing because the content is located in the issue folders.
-Go to the Processing menu > Issue Proc
-Check the columns and status filters 
-Check the Result tab
-Check that all the migration steps have been recorded.
-Scroll to the bottom of the page to see the result of the last operation.
-Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
+- Dependency: create_or_update_issues task successfully completed and access to the folders of the - classic website
+- Objective: Obtain the article files (pdf, xml, translation, img/reviews) from the classic website and store them in the new system. 
+- Follow-up: Consult the logs of t* he celeryworker container
+
+#### Result:
+
+* Consult the Migration > Migrated Files menu
+* Although the migrated content of this task belongs to the articles, the status record is made in Issue Processing because the content is located in the issue folders.
+* Go to the Processing menu > Issue Proc
+* Check the columns and status filters 
+* Check the Result tab
+* Check that all the migration steps have been recorded.
+* Scroll to the bottom of the page to see the result of the last operation.
+* Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
 **Note:** in all listings, the column headings can be clicked to reorder the list by column.
 
 ### get_xmls task
-Dependency:  task_migrate_document_files task successfully completed
-Objective: Obtain the native XML or generate the XML from the article data and the files migrated from the translations folders.
-Follow-up: Consult the logs of the celeryworker container
-Result:
-Consult the Processing menu > XML from HTML
-Consult the Processing menu > Article Proc
-Check the columns and status filters 
-Check the Result tab
-Check that all the migration steps have been recorded.
-Scroll to the bottom of the page to see the result of the last operation.
-Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
+- Dependency:  task_migrate_document_files task successfully completed
+- Objective: Obtain the native XML or generate the XML from the article data and the files migrated from the translations folders.
+- Follow-up: Consult the logs of the celeryworker container
+
+#### Result:
+* Consult the Processing menu > XML from HTML
+* Consult the Processing menu > Article Proc
+* Check the columns and status filters 
+* Check the Result tab
+* Check that all the migration steps have been recorded.
+* Scroll to the bottom of the page to see the result of the last operation.
+* Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
 **Note:** in all listings, the column headings can be clicked to reorder the list by column.
+
 ### generate_sps_packages task
-Dependency: get_xmls task successfully completed
-Objective: Get the XML and other migrated files and create an SPS package for each article. 
+- Dependency: get_xmls task successfully completed
+- Objective: Get the XML and other migrated files and create an SPS package for each article. 
 Interaction: core.scielo.org and minio.scielo.xxx (minio of the collection's domain)
-Follow-up: Consult the celeryworker container logs
-Result:
-Consult the Processing menu > SPS Packages
-Go to Processing menu > Article Proc
-Check the columns and status filters 
-Consult the Result tab
-Check that all the migration steps have been recorded.
-Scroll to the bottom of the page to see the result of the last operation.
-Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
+- Follow-up: Consult the celeryworker container logs
+
+#### Result:
+* Consult the Processing menu > SPS Packages
+* Go to Processing menu > Article Proc
+* Check the columns and status filters 
+* Consult the Result tab
+* Check that all the migration steps have been recorded.
+* Scroll to the bottom of the page to see the result of the last operation.
+* Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
 **Note:** in all listings, the column headings can be clicked to reorder the list by column.
 
 ### create_or_update_articles task
-Dependency: generate_sps_packages task successfully completed 
-Objective: to create the records with article data from the XMLs
+- Dependency: generate_sps_packages task successfully completed 
+- Objective: to create the records with article data from the XMLs
 Follow-up: Consult the logs of the celeryworker container
-Result:
-Consult the Articles menu > Articles
-Go to Processing menu > Article Proc
-Check the columns and status filters 
-Check the Result tab
-Check that all the migration steps have been recorded.
-Scroll to the bottom of the page to see the result of the last operation.
-Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
+
+#### Result:
+- Consult the Articles menu > Articles
+* Go to Processing menu > Article Proc
+* Check the columns and status filters 
+* Check the Result tab
+* Check that all the migration steps have been recorded.
+* Scroll to the bottom of the page to see the result of the last operation.
+* Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail * reporting the problem.
 **Note:** in all listings, the column headings can be clicked to reorder the list by column.
 
 ### publish_articles task
-Dependency: create_or_update_articles task successfully completed 
-Goal: Publish the articles on the new website
+- Dependency: create_or_update_articles task successfully completed 
+- Goal: Publish the articles on the new website
 Follow-up: Consult the logs of the celeryworker container
-Result:
-Consult the new website
-Go to Processing menu > Article Proc
-Check the columns and status filters 
-Check the Result tab
-Check that all the migration steps have been recorded.
-Scroll to the bottom of the page to see the result of the last operation.
-Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
+
+#### Result:
+- Consult the new website
+* Go to Processing menu > Article Proc
+* Check the columns and status filters 
+* Check the Result tab
+* Check that all the migration steps have been recorded.
+* Scroll to the bottom of the page to see the result of the last operation.
+* Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail * reporting the problem.
 **Note:** in all listings, the column headings can be clicked to reorder the list by column.
 
 # What to backup
 OPAC
-complete 
+- ...
+
+
 Upload
-Database: ../scms_data
-Files: ./core/media
-Minio: ../minio/data
+- Database: ../scms_data
+- Files: ./core/media
+- Minio: ../minio/data
 
 # Nginx configuration
 ## Configuring Nginx for OPAC and Upload on the same machine
@@ -593,7 +649,7 @@ Configuring Nginx for Upload
 
 IMPORTANT: This configuration does not take into account the SSL configuration and this Upload configuration using Nginx is for the case of a dedicated server for Upload. 
 
-1. To make the necessary settings for the Upload production environment, the domain must be configured in the Nginx configuration file.
+To make the necessary settings for the Upload production environment, the domain must be configured in the Nginx configuration file.
 
 Nginx configuration file, located in the 
 scms-upload/nginx/conf.d/upload.conf path:
