@@ -1,9 +1,7 @@
 # What is this document?
 The purpose of this document is to present the procedures for installing and configuring the Site and Upload applications in the production environment using Docker with the Rocky Linux 9.3 operating system.
 
-This document is also published in ([Español](https://docs.google.com/document/d/1E3EV-xTEjcUZeD09sk0s-AQvrERkyg_jhX8eKXtPG4c/edit#heading=h.ox1x6p86aef5) and Português).
-
-The Site and Upload applications are part of the technological renewal project ([versão em português](https://docs.google.com/document/d/1d4HjDMcg6TYFPAalN47xgVBiS_Al7cp9tD_NmG0QceM/edit) | [English version (to add)](https://...) | [versión en Español (a traducir)](https://...) )
+The Site and Upload applications are part of the [technological renewal project](https://docs.google.com/document/d/1AxBrYairqbRh3_AO6NSaH1su1UapxExb6FQWX33_sco/edit#heading=h.caeye0gfi8qx).
 
 <img  alt="Mind map of the applications and modules of the new platform" src="https://github.com/scieloorg/opac_5/assets/505143/5f10fdbf-135c-4e6c-b188-6d49213c26d6">
 Figure 1. Applications and modules of the new platform
