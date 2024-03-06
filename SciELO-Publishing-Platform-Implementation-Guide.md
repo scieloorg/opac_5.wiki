@@ -1,12 +1,14 @@
 # What is this document?
 The purpose of this document is to present the procedures for installing and configuring the Site and Upload applications in the production environment using Docker with the Rocky Linux 9.3 operating system.
 
-The Site and Upload applications are part of the [technological renewal project](https://docs.google.com/document/d/1AxBrYairqbRh3_AO6NSaH1su1UapxExb6FQWX33_sco/edit#heading=h.caeye0gfi8qx).
+The Site and Upload applications are part of the [SciELO methodological platform renewal project 2023-2025](https://docs.google.com/document/d/1AxBrYairqbRh3_AO6NSaH1su1UapxExb6FQWX33_sco/edit#heading=h.caeye0gfi8qx).
 
-<img  alt="Mind map of the applications and modules of the new platform" src="https://github.com/scieloorg/opac_5/assets/505143/5f10fdbf-135c-4e6c-b188-6d49213c26d6">
+<img width="600"  alt="Mind map of the applications and modules of the new platform" src="https://github.com/scieloorg/opac_5/assets/505143/5f10fdbf-135c-4e6c-b188-6d49213c26d6">
+
 Figure 1. Applications and modules of the new platform
 
-<img alt="Mind map or the technologies adopted by the new platform" src="https://github.com/scieloorg/opac_5/assets/505143/41e47758-a90c-4039-a5d9-9122c553ede2">
+<img height="600" alt="Mind map or the technologies adopted by the new platform" src="https://github.com/scieloorg/opac_5/assets/505143/41e47758-a90c-4039-a5d9-9122c553ede2">
+
 Figure 2. Technologies adopted by the new platform 
 
 
@@ -242,7 +244,7 @@ MINIO_ROOT_PASSWORD=
 
 Figure 3.Configuring access keys in Minio version/minio:RELEASE.2022-09-17T00-09-45Z
 
-<img width="452" alt="image" src="https://github.com/scieloorg/opac_5/assets/505143/e98976ae-cb01-4f6e-877e-27d5e6c396b6">
+<img alt="image" src="https://github.com/scieloorg/opac_5/assets/505143/e98976ae-cb01-4f6e-877e-27d5e6c396b6">
 
 Figure 4. Configuring access keys in Latest version (not working yet)
 
