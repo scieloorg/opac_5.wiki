@@ -1,3 +1,5 @@
+_Translation: Lilian Calò, 04-Mar-2024_
+
 # What is this document?
 The purpose of this document is to present the procedures for installing and configuring the Site and Upload applications in the production environment using Docker with the Rocky Linux 9.3 operating system.
 
