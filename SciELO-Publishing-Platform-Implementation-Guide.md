@@ -345,6 +345,7 @@ Example values for the New Websites Configurations fields:
 - Bucket app subdir: Subfolder for the bucket, e.g., website
 - Access key: Access key for File Storage  (created according to Minio’s procedure)
 - Secret key: Secret key for File Storage (created according to Minio’s procedure)
+- Secure: not checked (if it is still without SSL configuration); checked (with SSL configuration is already done); 
 
 ### Classic website configuration
 
