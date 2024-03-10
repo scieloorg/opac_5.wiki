@@ -250,6 +250,8 @@ Figure 3.Configuring access keys in Minio version/minio:RELEASE.2022-09-17T00-09
 
 Figure 4. Configuring access keys in Latest version (not working yet)
 
+3. Add MinIO in the web server configuration (nginx), i.e., MinIO must be accessible as a web application to provide the XML, PDF and images. This address will be used at Upload configuration.
+
 ## E-mail service configuration
 Create the file .envs/.production/.django, using as a model https://github.com/scieloorg/scms-upload/blob/main/.envs/.production/.django, and completing the variables in the `EMAIL section`
 
@@ -287,7 +289,7 @@ Configure the web server according to the sections on Configuring Nginx
 Access the application. 
 
 
-## Acess the upload.scielo.xxx
+## Access the upload.scielo.xxx
 Access the address configured on the web server: http://localhost:8000 or the address configured in Nginx.
 
 
@@ -340,7 +342,7 @@ Example values for the New Websites Configurations fields:
 
 2. Fill in the Files Storage configuration data
 - Name: Give a name to identify this minio website
-- URL: However, if MinIO is as a service in the container stack, complete with minio:9000
+- URL: However, if MinIO is as a service in the container stack, complete with the address configured in the web server (nginx)
 - Bucket root: Bucket name, e.g., scielo
 - Bucket app subdir: Subfolder for the bucket, e.g., website
 - Access key: Access key for File Storage  (created according to Minio’s procedure)
