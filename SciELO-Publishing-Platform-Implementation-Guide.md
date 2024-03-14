@@ -499,7 +499,7 @@ Interaction: new website
 - Dependency:  create_or_update_issues task successfully completed 
 - Goal: Publish issue data on the quality assurance (QA) website
 Interaction: new website
-- Follow-up: Consult the logs of the celeryworker container
+- Follow-up: Consult the logs of celeryworker container
 
 #### Result
 * Consult the quality assurance (QA) website
@@ -514,7 +514,7 @@ Interaction: new website
  
 ### task_migrate_document_records task
 - Dependency: create_or_update_issues task successfully completed and access to the folders on the classic website
-- Objective: Obtain the article records from the classic website and store them in the new system. Consider adding `journal_acron` and/or `publication_year` parameters to execute it for a smaller amount.
+- Objective: Obtain the article records from the classic website and store them in the new system. Consider adding `journal_acron` and/or `publication_year` parameters to execute it for a smaller amount. E.g.: `{"journal_acron": "xyz", "publication_year": "2013"}`, `{"journal_acron": "xyz"}`, `{"publication_year": "2013"}`
 - Follow-up: Consult the logs of the celeryworker container
 
 #### Result
@@ -532,8 +532,8 @@ Interaction: new website
 
 ### task_migrate_document_files task
 - Dependency: create_or_update_issues task successfully completed and access to the folders of the - classic website
-- Objective: Obtain the article files (pdf, xml, translation, img/reviews) from the classic website and store them in the new system. Consider adding `journal_acron` and/or `publication_year` parameters to execute it for a smaller amount.
-- Follow-up: Consult the logs of t* he celeryworker container
+- Objective: Obtain the article files (pdf, xml, translation, img/reviews) from the classic website and store them in the new system. Consider adding `journal_acron` and/or `publication_year` parameters to execute it for a smaller amount. E.g.: `{"journal_acron": "xyz", "publication_year": "2013"}`, `{"journal_acron": "xyz"}`, `{"publication_year": "2013"}`
+- Follow-up: Consult the logs of the celeryworker container
 
 #### Result
 
