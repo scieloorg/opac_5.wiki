@@ -27,8 +27,11 @@ The prerequisites for installing the Site (opac) and Upload application are high
 ### Ideal
 - 4 GB to run the containers.
 - 4 processors with 64-bit architecture.
+
+### Hard disk
 - On average, 1 Gb for 10,000 articles for the MongoDB database.
 - Space for other files, such as temporary files, access logs and others.
+
 ## To Upload
 ### Minimum
 - At least 2 GB of memory to run the containers.
@@ -37,12 +40,14 @@ The prerequisites for installing the Site (opac) and Upload application are high
 ### Ideal
 - At least 4 GB of memory to run the containers.
 - At least 4 processors with 64-bit architecture.
-Estimated storage space
-- Space to store the migrated files: check the space used in htdocs/img, bases/xml, bases/pdf, bases/translation. On average, 20 Gb for 10,000 articles;
-- Space to store new files and their versions: on average, 20 Gb for 10,000 articles;
-- Space to store data in the Postgres database: on average, 10 Gb for 10,000 articles.
-- Space to store files in MinIO: check the space used in htdocs/img, bases/xml, bases/pdf, bases/translation. On average, 20 Gb for 10,000 articles;
-- Space for other files, such as temporary files, original zip packages and others.
+
+### Hard disk
+Estimated total of 50 Gb for 10,000 articles:
+- migrated files: check the space used in htdocs/img, bases/xml, bases/pdf, bases/translation. On average, 20 Gb for 10,000 articles;
+- new files and their versions: on average, 20 Gb for 10,000 articles;
+- Postgres database: on average, 10 Gb for 10,000 articles;
+- MinIO: check the space used in htdocs/img, bases/xml, bases/pdf, bases/translation. On average, 20 Gb for 10,000 articles;
+- other files, such as temporary files, original zip packages and others.
 
 ## Other prerequisites
 - hub.docker.com account
@@ -414,7 +419,7 @@ Once everything is set up, create the start task which will create all the tasks
 - Objective: to obtain the journal records from the classic website database and insert them into the new system 
 - Follow-up: Consult the logs of the celeryworker container
 
-#### Result:
+#### Result
 * Consult the Migration > Migrated Journals menu
 * Consult the Processing menu > Journal Proc
 * Check the columns and status filters 
@@ -422,6 +427,7 @@ Once everything is set up, create the start task which will create all the tasks
 * Check that all the migration steps have been recorded.
 * Scroll to the bottom of the page to see the result of the last operation.
 * Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
+
 **Note:** in all listings, the column headings can be clicked to reorder the list by column.
 
 ### migrate_issue_databases task
@@ -429,7 +435,7 @@ Once everything is set up, create the start task which will create all the tasks
 - Objective: to obtain the issue records from the classic website database and insert them into the new system 
 - Follow-up: Consult the logs of the celeryworker container
 
-#### Result:
+#### Result
 * Consult the Migration > Migrated Issues menu
 * Go to Processing menu > Issue Proc
 * Check the columns and status filters 
@@ -437,6 +443,7 @@ Once everything is set up, create the start task which will create all the tasks
 * Check that all the migration steps have been recorded.
 * Scroll to the bottom of the page to see the result of the last operation.
 * Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
+
 **Note:** in all listings, the column headings can be clicked to reorder the list by column.
 
 ### create_or_update_journals task
@@ -444,7 +451,7 @@ Once everything is set up, create the start task which will create all the tasks
 - Objective: to create the records with journal data from the migrated data
 Follow-up: Consult the logs of the celeryworker container
 
-#### Result:
+#### Result
 - Consult the Journals > Journals menu
 * Consult the Processing menu > Journal Proc
 * Check the columns and status filters 
@@ -452,6 +459,7 @@ Follow-up: Consult the logs of the celeryworker container
 * Check that all the migration steps have been recorded.
 * Scroll to the bottom of the page to see the result of the last operation.
 * Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail * reporting the problem.
+
 **Note:** in all listings, the column headings can be clicked to reorder the list by column.
 
 ### create_or_update_issues task
@@ -459,7 +467,7 @@ Follow-up: Consult the logs of the celeryworker container
 - Objective: to create the records with issue data from the migrated data
 Follow-up: Consult the logs of the celeryworker container
 
-#### Result:
+#### Result
 - Go to the Issues > Issues menu
 * Go to the Processing menu > Issue Proc
 * Check the columns and status filters 
@@ -467,6 +475,7 @@ Follow-up: Consult the logs of the celeryworker container
 * Check that all the migration steps have been recorded.
 * Scroll to the bottom of the page to see the result of the last operation.
 * Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail * reporting the problem.
+
 **Note:** in all listings, the column headings can be clicked to reorder the list by column.
 
 ### publish_journals task
@@ -475,7 +484,7 @@ Follow-up: Consult the logs of the celeryworker container
 Interaction: new website
 - Follow-up: Consult the logs of the celeryworker container
 
-#### Result:
+#### Result
 * Consult the quality assurance (QA) website
 * Go to Processing menu > Journal Proc
 * Check the columns and status filters 
@@ -483,6 +492,7 @@ Interaction: new website
 * Check that all the migration steps have been recorded.
 * Scroll to the bottom of the page to see the result of the last operation.
 * Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
+
 **Note:** in all listings, the column headings can be clicked to reorder the list by column.
 
 ### publish_issues task
@@ -491,7 +501,7 @@ Interaction: new website
 Interaction: new website
 - Follow-up: Consult the logs of the celeryworker container
 
-#### Result:
+#### Result
 * Consult the quality assurance (QA) website
 * Go to the Processing menu > Issue Proc
 * Check the columns and status filters 
@@ -499,14 +509,15 @@ Interaction: new website
 * Check that all the migration steps have been recorded.
 * Scroll to the bottom of the page to see the result of the last operation.
 * Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
+
 **Note:** in all listings, the column headings can be clicked to reorder the list by column.
  
 ### task_migrate_document_records task
 - Dependency: create_or_update_issues task successfully completed and access to the folders on the classic website
-- Objective: Obtain the article records from the classic website and store them in the new system 
+- Objective: Obtain the article records from the classic website and store them in the new system. Considere complete `journal_acron` and/or `publication_year` to execute it for a smaller amount.
 - Follow-up: Consult the logs of the celeryworker container
 
-#### Result:
+#### Result
 
 * Consult the Migration > Migrated Article menu
 * Although the migrated content of this task belongs to the articles, the status record is made in Issue Processing because the content is located in the issue folders.
@@ -516,14 +527,15 @@ Interaction: new website
 * Check that all the migration steps have been recorded.
 * Scroll to the bottom of the page to see the result of the last operation.
 * Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
+
 **Note:** in all listings, the column headings can be clicked to reorder the list by column.
 
 ### task_migrate_document_files task
 - Dependency: create_or_update_issues task successfully completed and access to the folders of the - classic website
-- Objective: Obtain the article files (pdf, xml, translation, img/reviews) from the classic website and store them in the new system. 
+- Objective: Obtain the article files (pdf, xml, translation, img/reviews) from the classic website and store them in the new system. Considere complete `journal_acron` and/or `publication_year` to execute it for a smaller amount.
 - Follow-up: Consult the logs of t* he celeryworker container
 
-#### Result:
+#### Result
 
 * Consult the Migration > Migrated Files menu
 * Although the migrated content of this task belongs to the articles, the status record is made in Issue Processing because the content is located in the issue folders.
@@ -533,6 +545,7 @@ Interaction: new website
 * Check that all the migration steps have been recorded.
 * Scroll to the bottom of the page to see the result of the last operation.
 * Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
+
 **Note:** in all listings, the column headings can be clicked to reorder the list by column.
 
 ### get_xmls task
@@ -540,7 +553,7 @@ Interaction: new website
 - Objective: Obtain the native XML or generate the XML from the article data and the files migrated from the translations folders.
 - Follow-up: Consult the logs of the celeryworker container
 
-#### Result:
+#### Result
 * Consult the Processing menu > XML from HTML
 * Consult the Processing menu > Article Proc
 * Check the columns and status filters 
@@ -548,6 +561,7 @@ Interaction: new website
 * Check that all the migration steps have been recorded.
 * Scroll to the bottom of the page to see the result of the last operation.
 * Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
+
 **Note:** in all listings, the column headings can be clicked to reorder the list by column.
 
 ### generate_sps_packages task
@@ -556,7 +570,7 @@ Interaction: new website
 Interaction: core.scielo.org and minio.scielo.xxx (minio of the collection's domain)
 - Follow-up: Consult the celeryworker container logs
 
-#### Result:
+#### Result
 * Consult the Processing menu > SPS Packages
 * Go to Processing menu > Article Proc
 * Check the columns and status filters 
@@ -564,6 +578,7 @@ Interaction: core.scielo.org and minio.scielo.xxx (minio of the collection's dom
 * Check that all the migration steps have been recorded.
 * Scroll to the bottom of the page to see the result of the last operation.
 * Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
+
 **Note:** in all listings, the column headings can be clicked to reorder the list by column.
 
 ### create_or_update_articles task
@@ -571,7 +586,7 @@ Interaction: core.scielo.org and minio.scielo.xxx (minio of the collection's dom
 - Objective: to create the records with article data from the XMLs
 Follow-up: Consult the logs of the celeryworker container
 
-#### Result:
+#### Result
 - Consult the Articles menu > Articles
 * Go to Processing menu > Article Proc
 * Check the columns and status filters 
@@ -579,6 +594,7 @@ Follow-up: Consult the logs of the celeryworker container
 * Check that all the migration steps have been recorded.
 * Scroll to the bottom of the page to see the result of the last operation.
 * Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail * reporting the problem.
+
 **Note:** in all listings, the column headings can be clicked to reorder the list by column.
 
 ### publish_articles task
@@ -586,7 +602,7 @@ Follow-up: Consult the logs of the celeryworker container
 - Goal: Publish the articles on the new website
 Follow-up: Consult the logs of the celeryworker container
 
-#### Result:
+#### Result
 - Consult the new website
 * Go to Processing menu > Article Proc
 * Check the columns and status filters 
@@ -594,6 +610,7 @@ Follow-up: Consult the logs of the celeryworker container
 * Check that all the migration steps have been recorded.
 * Scroll to the bottom of the page to see the result of the last operation.
 * Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail * reporting the problem.
+
 **Note:** in all listings, the column headings can be clicked to reorder the list by column.
 
 # What to backup
