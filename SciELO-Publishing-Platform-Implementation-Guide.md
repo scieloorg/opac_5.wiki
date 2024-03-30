@@ -423,9 +423,8 @@ Once everything is set up, create the start task which will create all the tasks
 * Consult the Migration > Migrated Journals menu
 * Consult the Processing menu > Journal Proc
 * Check the columns and status filters 
-* Check the Result tab
+* Check the 'Events newest to oldest' tab (since v2.3.0) | 'Result' tab (previous releases)
 * Check that all the migration steps have been recorded.
-* Scroll to the bottom of the page to see the result of the last operation.
 * Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
 
 **Note:** in all listings, the column headings can be clicked to reorder the list by column.
@@ -439,9 +438,8 @@ Once everything is set up, create the start task which will create all the tasks
 * Consult the Migration > Migrated Issues menu
 * Go to Processing menu > Issue Proc
 * Check the columns and status filters 
-* Check the Result tab
+* Check the 'Events newest to oldest' tab (since v2.3.0) | 'Result' tab (previous releases)
 * Check that all the migration steps have been recorded.
-* Scroll to the bottom of the page to see the result of the last operation.
 * Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
 
 **Note:** in all listings, the column headings can be clicked to reorder the list by column.
@@ -455,10 +453,9 @@ Follow-up: Consult the logs of the celeryworker container
 - Consult the Journals > Journals menu
 * Consult the Processing menu > Journal Proc
 * Check the columns and status filters 
-* Check the Result tab
+* Check the 'Events newest to oldest' tab (since v2.3.0) | 'Result' tab (previous releases)
 * Check that all the migration steps have been recorded.
-* Scroll to the bottom of the page to see the result of the last operation.
-* Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail * reporting the problem.
+* Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
 
 **Note:** in all listings, the column headings can be clicked to reorder the list by column.
 
@@ -471,10 +468,9 @@ Follow-up: Consult the logs of the celeryworker container
 - Go to the Issues > Issues menu
 * Go to the Processing menu > Issue Proc
 * Check the columns and status filters 
-* Check the Result tab
+* Check the 'Events newest to oldest' tab (since v2.3.0) | 'Result' tab (previous releases)
 * Check that all the migration steps have been recorded.
-* Scroll to the bottom of the page to see the result of the last operation.
-* Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail * reporting the problem.
+* Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
 
 **Note:** in all listings, the column headings can be clicked to reorder the list by column.
 
@@ -488,9 +484,8 @@ Interaction: new website
 * Consult the quality assurance (QA) website
 * Go to Processing menu > Journal Proc
 * Check the columns and status filters 
-* Check the Result tab
+* Check the 'Events newest to oldest' tab (since v2.3.0) | 'Result' tab (previous releases)
 * Check that all the migration steps have been recorded.
-* Scroll to the bottom of the page to see the result of the last operation.
 * Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
 
 **Note:** in all listings, the column headings can be clicked to reorder the list by column.
@@ -507,7 +502,6 @@ Interaction: new website
 * Check the columns and status filters 
 * See the Result tab
 * Check that all the migration steps have been recorded.
-* Scroll to the bottom of the page to see the result of the last operation.
 * Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
 
 **Note:** in all listings, the column headings can be clicked to reorder the list by column.
@@ -525,7 +519,6 @@ Interaction: new website
 * Check the columns and status filters 
 * Go to the Result tab
 * Check that all the migration steps have been recorded.
-* Scroll to the bottom of the page to see the result of the last operation.
 * Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
 
 **Note:** in all listings, the column headings can be clicked to reorder the list by column.
@@ -541,9 +534,8 @@ Interaction: new website
 * Although the migrated content of this task belongs to the articles, the status record is made in Issue Processing because the content is located in the issue folders.
 * Go to the Processing menu > Issue Proc
 * Check the columns and status filters 
-* Check the Result tab
+* Check the 'Events newest to oldest' tab (since v2.3.0) | 'Result' tab (previous releases)
 * Check that all the migration steps have been recorded.
-* Scroll to the bottom of the page to see the result of the last operation.
 * Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
 
 **Note:** in all listings, the column headings can be clicked to reorder the list by column.
@@ -557,9 +549,8 @@ Interaction: new website
 * Consult the Processing menu > XML from HTML
 * Consult the Processing menu > Article Proc
 * Check the columns and status filters 
-* Check the Result tab
+* Check the 'Events newest to oldest' tab (since v2.3.0) | 'Result' tab (previous releases)
 * Check that all the migration steps have been recorded.
-* Scroll to the bottom of the page to see the result of the last operation.
 * Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
 
 **Note:** in all listings, the column headings can be clicked to reorder the list by column.
@@ -576,7 +567,6 @@ Interaction: core.scielo.org and minio.scielo.xxx (minio of the collection's dom
 * Check the columns and status filters 
 * Consult the Result tab
 * Check that all the migration steps have been recorded.
-* Scroll to the bottom of the page to see the result of the last operation.
 * Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
 
 **Note:** in all listings, the column headings can be clicked to reorder the list by column.
@@ -590,10 +580,9 @@ Follow-up: Consult the logs of the celeryworker container
 - Consult the Articles menu > Articles
 * Go to Processing menu > Article Proc
 * Check the columns and status filters 
-* Check the Result tab
+* Check the 'Events newest to oldest' tab (since v2.3.0) | 'Result' tab (previous releases)
 * Check that all the migration steps have been recorded.
-* Scroll to the bottom of the page to see the result of the last operation.
-* Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail * reporting the problem.
+* Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
 
 **Note:** in all listings, the column headings can be clicked to reorder the list by column.
 
@@ -606,10 +595,9 @@ Follow-up: Consult the logs of the celeryworker container
 - Consult the new website
 * Go to Processing menu > Article Proc
 * Check the columns and status filters 
-* Check the Result tab
+* Check the 'Events newest to oldest' tab (since v2.3.0) | 'Result' tab (previous releases)
 * Check that all the migration steps have been recorded.
-* Scroll to the bottom of the page to see the result of the last operation.
-* Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail * reporting the problem.
+* Consult the Unexpected E... menu to identify unexpected problems. In this case, send an e-mail reporting the problem.
 
 **Note:** in all listings, the column headings can be clicked to reorder the list by column.
 
