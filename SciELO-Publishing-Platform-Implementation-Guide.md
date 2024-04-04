@@ -206,7 +206,8 @@ mkdir upload
 
 3. Open a terminal in the newly created folder and download the application upload from GitHub. Access the link https://github.com/scieloorg/scms-upload/releases, check the latest version.
 ```console
-wget https://github.com/scieloorg/scms-upload/releases/latest (link for the latest version) 
+#  (link for the latest version) 
+wget https://github.com/scieloorg/scms-upload/releases/latest
 ```
 4. Unzip thevx.x.x.zip file
 ```console
