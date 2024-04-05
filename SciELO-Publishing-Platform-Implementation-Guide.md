@@ -151,7 +151,7 @@ cd opac_5
 7. Ensure that the folder has the appropriate group and user and guarantee read, write and execute permissions for the group and user. Avoid using root:root.
 
 ```console
-sudo chown -R group:user .
+sudo chown -R user:group .
 ```
 
 ```console
