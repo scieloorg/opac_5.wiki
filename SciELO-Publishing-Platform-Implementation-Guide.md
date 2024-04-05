@@ -231,7 +231,11 @@ cd upload
 8. Make sure that the folder has the appropriate group and user and guarantee read, write, and execute permissions for the group and user.
 
 ```console
-sudo chown -R group:user
+sudo groupadd group
+```
+
+```console
+sudo chown -R user:group
 sudo chmod 775 -R .
 ```
 
