@@ -239,6 +239,11 @@ sudo chown -R user:group
 sudo chmod 775 -R .
 ```
 
+9. To update the upload, just perform the build again.
+
+```console
+make build_no_cache compose=production.yml
+```
 
 ## MinIO configuration
 **MinIO** is a web application to store image, pdf, xml and other files in the cloud.
