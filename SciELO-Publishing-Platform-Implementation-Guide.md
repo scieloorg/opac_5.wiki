@@ -54,7 +54,7 @@ Estimated total of 50 Gb for 10,000 articles:
 - email preferably impersonal for use of the APIs, mainly because it is not possible to have duplicate emails registered in the system
 - to have an email server / service
 - conversion of databases, i.e. binary files with .mst and .xrf extensions, to text files with .id extension 
-- access to the classic website folders (bases/xml, bases/pdf, bases/translation, bases-work/*, serial) with reading permission. Read '[Creating access to classic website folders](https://github.com/scieloorg/opac_5/wiki/SciELO-Publishing-Platform-Implementation-Guide/_edit#creating-access-to-classic-website-folders)' 
+- access to the classic website folders (bases/xml, bases/pdf, bases/translation, bases-work/*, serial) with reading permission. Read '[Creating access to classic website folders](https://github.com/scieloorg/opac_5/wiki/SciELO-Publishing-Platform-Implementation-Guide/#creating-access-to-classic-website-folders)' 
 - Linux server with utilities:
  - Makefile: to start the application. The Makefile simplifies the execution of various Docker and docker-compose commands, which makes the application startup process faster and less prone to errors.
  - Docker and Docker-compose: Docker ensures the operational consistency of the application in different environments by packaging applications in isolated containers. Docker-Compose, in turn, is used to define and manage the execution of these containers. The settings required for this are detailed in a file called docker-compose.yml.
