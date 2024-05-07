@@ -382,7 +382,7 @@ Example values for the New Websites Configurations fields:
 ### Classic website configuration
 
 1. Go to the Classic website configurations menu
-2. Map each of the classic website folders mentioned below. Read '[Creating access to classic website folders](https://github.com/scieloorg/opac_5/wiki/SciELO-Publishing-Platform-Implementation-Guide/_edit#creating-access-to-classic-website-folders)' 
+2. Map each of the classic website folders mentioned below. Read '[Creating access to classic website folders](https://github.com/scieloorg/opac_5/wiki/SciELO-Publishing-Platform-Implementation-Guide/#creating-access-to-classic-website-folders)' 
 3. Fill in the Website configuration data. Note `/scielo_www` corresponds to `scielo/www` (path to classic website folders).
 - Collection: Name of the collection 
 - Title path: Website path to Title (/scielo_www/new_platform/bases_for_upload/title.id)
