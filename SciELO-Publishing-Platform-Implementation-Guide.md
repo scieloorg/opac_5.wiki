@@ -54,7 +54,7 @@ Estimated total of 50 Gb for 10,000 articles:
 - email preferably impersonal for use of the APIs, mainly because it is not possible to have duplicate emails registered in the system
 - to have an email server / service
 - conversion of databases, i.e. binary files with .mst and .xrf extensions, to text files with .id extension 
-- access to the classic website folders (bases/xml, bases/pdf, bases/translation, bases-work/*, serial) with reading permission 
+- access to the classic website folders (bases/xml, bases/pdf, bases/translation, bases-work/*, serial) with reading permission. Read '[Creating access to classic website folders](https://github.com/scieloorg/opac_5/wiki/SciELO-Publishing-Platform-Implementation-Guide/_edit#creating-access-to-classic-website-folders)' 
 - Linux server with utilities:
  - Makefile: to start the application. The Makefile simplifies the execution of various Docker and docker-compose commands, which makes the application startup process faster and less prone to errors.
  - Docker and Docker-compose: Docker ensures the operational consistency of the application in different environments by packaging applications in isolated containers. Docker-Compose, in turn, is used to define and manage the execution of these containers. The settings required for this are detailed in a file called docker-compose.yml.
@@ -102,6 +102,21 @@ sudo dnf install git
 ## Converting .mst and .xref files to .id
 On the classic website server, install the new_platform folder (https://github.com/scieloorg/classic_webiste_migration_tools) which contains a script to convert the databases into text files whose extension is .id, so that the contents of the classic website can be accessed with read permission. The result of this procedure will generate the new_platform/bases_for_upload folder in the classic website structure, along with the bases, bases-work, proc, htdocs etc. folders.
 Convert the binary files of the classic website's databases whose extensions are .mst and .xrf to files with the extension .id.
+
+
+## Creating access to classic website folders
+
+Using mount command, create in the same folder you will install the upload application, a volume named `scielo` with a subfolder named `www`. 
+For instance:
+
+```
+\-- home
+      \-- upload application folder
+      \-- scielo
+            \-- www
+```
+
+In the container, the `/home/scielo/www` path will be identified as `/scielo_www`.
 
 
 # SciELO website
@@ -367,8 +382,8 @@ Example values for the New Websites Configurations fields:
 ### Classic website configuration
 
 1. Go to the Classic website configurations menu
-2. Map each of the classic website folders mentioned below
-3. Fill in the Website configuration data
+2. Map each of the classic website folders mentioned below. Read '[Creating access to classic website folders](https://github.com/scieloorg/opac_5/wiki/SciELO-Publishing-Platform-Implementation-Guide/_edit#creating-access-to-classic-website-folders)' 
+3. Fill in the Website configuration data. Note `/scielo_www` corresponds to `scielo/www` (path to classic website folders).
 - Collection: Name of the collection 
 - Title path: Website path to Title (/scielo_www/new_platform/bases_for_upload/title.id)
 - Issue path: Website path to Issue (/scielo_www/new_platform/bases_for_upload/issue.id)
