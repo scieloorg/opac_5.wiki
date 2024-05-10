@@ -142,7 +142,7 @@ mkdir opac_5
 3. Open a terminal in the newly created folder and download GitHub’s opac_5 application. Access the link: https://github.com/scieloorg/opac_5/releases, check the latest version.
 
 ```console
-wget https://github.com/scieloorg/opac_5/archive/refs/tags/latest.zip 
+wget https://api.github.com/repos/scieloorg/opac_5/zipball/v5.3.2 
 ```
 
 4. Unzip the vx.x.x.zip file
