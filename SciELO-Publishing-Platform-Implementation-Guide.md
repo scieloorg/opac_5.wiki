@@ -222,11 +222,11 @@ mkdir upload
 3. Open a terminal in the newly created folder and download the application upload from GitHub. Access the link https://github.com/scieloorg/scms-upload/releases, check the latest version.
 ```console
 #  (link for the latest version) 
-wget https://github.com/scieloorg/scms-upload/releases/latest
+wget https://api.github.com/repos/scieloorg/opac_5/zipball/v5.3.2
 ```
-4. Unzip thevx.x.x.zip file
+4. Unzip the scieloorg-opac_5-vx.x.x.zip file
 ```console
-unzip vx.x.x.zip
+unzip scieloorg-opac_5-vx.x.x.zip
 ```
 
 5. After unzipping the vx.x.x.zip file, a folder called scms-upload-vx.x.x will be created
