@@ -142,16 +142,16 @@ mkdir opac_5
 3. Open a terminal in the newly created folder and download GitHub’s opac_5 application. Access the link: https://github.com/scieloorg/opac_5/releases, check the latest version.
 
 ```console
-wget https://api.github.com/repos/scieloorg/opac_5/zipball/v5.3.2 
+wget https://api.github.com/repos/scieloorg/scms-upload/zipball
 ```
 
-4. Unzip the vx.x.x.zip file
+4. Unzip the scieloorg-opac_5-vx.x.x.zip file
 
 ```console
-unzip v.x.x.zip
+unzip scieloorg-opac_5-vx.x.x.zip
 ```
 
-5. After unzipping the vx.x.x.zip file, a folder called opac_5-vx.x.x will be created. We recommend renaming it opac_5 to simplify access and organization:
+5. After unzipping the scieloorg-opac_5-vx.x.x.zip file, a folder called opac_5-vx.x.x will be created. We recommend renaming it opac_5 to simplify access and organization:
 
 ```console
 mv opac_5-vx.x.x opac_5
@@ -222,14 +222,14 @@ mkdir upload
 3. Open a terminal in the newly created folder and download the application upload from GitHub. Access the link https://github.com/scieloorg/scms-upload/releases, check the latest version.
 ```console
 #  (link for the latest version) 
-wget https://api.github.com/repos/scieloorg/opac_5/zipball/v5.3.2
+wget https://api.github.com/repos/scieloorg/scms-upload/zipball
 ```
-4. Unzip the scieloorg-opac_5-vx.x.x.zip file
+4. Unzip the scieloorg-scms-upload-vx.x.x.zip file
 ```console
-unzip scieloorg-opac_5-vx.x.x.zip
+unzip scieloorg-scms-upload-vx.x.x.zip
 ```
 
-5. After unzipping the vx.x.x.zip file, a folder called scms-upload-vx.x.x will be created
+5. After unzipping the scieloorg-scms-upload-vx.x.x.zip file, a folder called scms-upload-vx.x.x will be created
 6. Copy the content of scms-upload-vx.x.x into the existing upload folder.
 
 ```console
