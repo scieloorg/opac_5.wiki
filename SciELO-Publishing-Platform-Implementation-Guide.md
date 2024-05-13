@@ -244,13 +244,13 @@ cp -r scieloorg-scms-upload-xxxxxxx/* upload
 rm -rf scieloorg-scms-upload-xxxxxxx
 ```
 
-7. Enter the upload folder that was created after the clone:
+8. Enter the upload folder that was created after the clone:
 
 ```console
 cd upload
 ```
 
-8. Make sure that the folder has the appropriate group and user and guarantee read, write, and execute permissions for the group and user.
+9. Make sure that the folder has the appropriate group and user and guarantee read, write, and execute permissions for the group and user.
 
 ```console
 sudo groupadd group
@@ -261,7 +261,7 @@ sudo chown -R user:group
 sudo chmod 775 -R .
 ```
 
-9. To update the upload, just perform the build again.
+10. To update the upload, just perform the build again.
 
 ```console
 make build_no_cache compose=production.yml
