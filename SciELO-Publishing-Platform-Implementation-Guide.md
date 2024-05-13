@@ -233,8 +233,14 @@ unzip upload_latest.zip
 
 6. Copy the content of scieloorg-scms-upload-xxxxxxx into the existing upload folder.
 
+7. The scieloorg-scms-upload-xxxxxxx must be change to the name that was created in file system, example `scieloorg-scms-upload-xxxxxxx` can the `scieloorg-scms-upload-e0ecad2`, you can see the final number after the unzip. 
+
 ```console
 cp -r scieloorg-scms-upload-xxxxxxx/* upload
+
+```
+
+```console
 rm -rf scieloorg-scms-upload-xxxxxxx
 ```
 
