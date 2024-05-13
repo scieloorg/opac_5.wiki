@@ -142,19 +142,19 @@ mkdir opac_5
 3. Open a terminal in the newly created folder and download GitHub’s opac_5 application. Access the link: https://github.com/scieloorg/opac_5/releases, check the latest version.
 
 ```console
-wget https://api.github.com/repos/scieloorg/opac_5/zipball -O opac_latest.zip
+wget https://github.com/scieloorg/opac_5/archive/refs/tags/v5.3.2.zip
 ```
 
-4. Unzip the opac_latest.zip file
+4. Unzip the v5.3.2.zip file
 
 ```console
-unzip opac_latest.zip
+unzip v5.3.2.zip
 ```
 
-5. After unzipping the opac_latest.zip file, a folder called opac_latest will be created. We recommend renaming it opac_5 to simplify access and organization:
+5. After unzipping the v5.3.2.zip file, a folder called opac_5-5.3.2 will be created. We recommend renaming it opac_5 to simplify access and organization:
 
 ```console
-mv scieloorg-opac_5-xxxxxxx opac_5
+mv opac_5-5.3.2 opac_5
 ```
 
 6. Enter the opac_5 folder that was created after the clone:
