@@ -234,7 +234,7 @@ unzip v2.3.1.zip
 6. Copy the content of scms-upload-v2.3.1 into the existing upload folder.
 
 ```console
-cp -r scms-upload-v2.3.1/* upload
+cp -r scms-upload-2.3.1/* upload
 
 ```
 
