@@ -222,26 +222,24 @@ mkdir upload
 3. Open a terminal in the newly created folder and download the application upload from GitHub. Access the link https://github.com/scieloorg/scms-upload/releases, check the latest version.
 ```console
 #  (link for the latest version) 
-wget https://api.github.com/repos/scieloorg/scms-upload/zipball -O upload_latest.zip
+wget https://github.com/scieloorg/scms-upload/archive/refs/tags/v2.3.1.zip
 ```
 4. Unzip the upload_latest.zip file
 ```console
-unzip upload_latest.zip
+unzip v2.3.1.zip
 ```
 
-5. After unzipping the upload_latest.zip file, a folder called scieloorg-scms-upload-xxxxxxx will be created
+5. After unzipping the v2.3.1.zip file, a folder called scms-upload-v2.3.1 will be created
 
-6. Copy the content of scieloorg-scms-upload-xxxxxxx into the existing upload folder.
-
-7. The scieloorg-scms-upload-xxxxxxx must be change to the name that was created in file system, example `scieloorg-scms-upload-xxxxxxx` can the `scieloorg-scms-upload-e0ecad2`, you can see the final number after the unzip. 
+6. Copy the content of scms-upload-v2.3.1 into the existing upload folder.
 
 ```console
-cp -r scieloorg-scms-upload-xxxxxxx/* upload
+cp -r scms-upload-v2.3.1/* upload
 
 ```
 
 ```console
-rm -rf scieloorg-scms-upload-xxxxxxx
+rm -rf scms-upload-v2.3.1
 ```
 
 8. Enter the upload folder that was created after the clone:
