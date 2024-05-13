@@ -142,19 +142,19 @@ mkdir opac_5
 3. Open a terminal in the newly created folder and download GitHub’s opac_5 application. Access the link: https://github.com/scieloorg/opac_5/releases, check the latest version.
 
 ```console
-wget https://api.github.com/repos/scieloorg/opac_5/zipball
+wget https://api.github.com/repos/scieloorg/opac_5/zipball -O opac_latest.zip
 ```
 
-4. Unzip the scieloorg-opac_5-vx.x.x.zip file
+4. Unzip the opac_latest.zip file
 
 ```console
-unzip scieloorg-opac_5-vx.x.x.zip
+unzip opac_latest.zip
 ```
 
-5. After unzipping the scieloorg-opac_5-vx.x.x.zip file, a folder called opac_5-vx.x.x will be created. We recommend renaming it opac_5 to simplify access and organization:
+5. After unzipping the opac_latest.zip file, a folder called opac_latest will be created. We recommend renaming it opac_5 to simplify access and organization:
 
 ```console
-mv opac_5-vx.x.x opac_5
+mv scieloorg-opac_5-xxxxxxx opac_5
 ```
 
 6. Enter the opac_5 folder that was created after the clone:
@@ -222,19 +222,20 @@ mkdir upload
 3. Open a terminal in the newly created folder and download the application upload from GitHub. Access the link https://github.com/scieloorg/scms-upload/releases, check the latest version.
 ```console
 #  (link for the latest version) 
-wget https://api.github.com/repos/scieloorg/scms-upload/zipball
+wget https://api.github.com/repos/scieloorg/scms-upload/zipball -O upload_latest.zip
 ```
-4. Unzip the scieloorg-scms-upload-vx.x.x.zip file
+4. Unzip the upload_latest.zip file
 ```console
-unzip scieloorg-scms-upload-vx.x.x.zip
+unzip upload_latest.zip
 ```
 
-5. After unzipping the scieloorg-scms-upload-vx.x.x.zip file, a folder called scms-upload-vx.x.x will be created
-6. Copy the content of scms-upload-vx.x.x into the existing upload folder.
+5. After unzipping the upload_latest.zip file, a folder called scieloorg-scms-upload-xxxxxxx will be created
+
+6. Copy the content of scieloorg-scms-upload-xxxxxxx into the existing upload folder.
 
 ```console
-cp -r scms-upload-vx.x.x/* upload
-rm -rf scms-upload-vx.x.x
+cp -r scieloorg-scms-upload-xxxxxxx/* upload
+rm -rf scieloorg-scms-upload-xxxxxxx
 ```
 
 7. Enter the upload folder that was created after the clone:
