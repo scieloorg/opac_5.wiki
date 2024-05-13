@@ -220,8 +220,8 @@ mkdir upload
 ```
 
 3. Open a terminal in the newly created folder and download the application upload from GitHub. Access the link https://github.com/scieloorg/scms-upload/releases, check the latest version.
-```console
 #  (link for the latest version) 
+```console
 wget https://github.com/scieloorg/scms-upload/archive/refs/tags/v2.3.1.zip
 ```
 4. Unzip the upload_latest.zip file
