@@ -239,7 +239,7 @@ cp -r scms-upload-2.3.1/* upload
 ```
 
 ```console
-rm -rf scms-upload-v2.3.1
+rm -rf scms-upload-2.3.1
 ```
 
 8. Enter the upload folder that was created after the clone:
@@ -255,7 +255,7 @@ sudo groupadd group
 ```
 
 ```console
-sudo chown -R user:group
+sudo chown -R user:group .
 sudo chmod 775 -R .
 ```
 
