@@ -325,7 +325,7 @@ Access the application.
 
 
 ## Access the upload.scielo.xxx
-Access the address configured on the web server: http://localhost:8000 or the address configured in Nginx.
+Access the address configured on the web server: https://upload.scielo.xxx/admin (address configured in Nginx).
 
 
 ## Configuring the Upload application
