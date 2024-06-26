@@ -439,6 +439,8 @@ Once everything is set up, create the start task which will create all the tasks
 5. In the Keyword Arguments field, add the value: `{"enable": false}`. With this value, the tasks have to be executed manually. With `{"enable": true}`, the tasks are expected to run automatically at the scheduled time. Initially we'll use `{"enable": false}`
 6. Click on "Run" button, to execute the start task and get all the tasks created
 
+## Migration and publication tasks
+
 [How to migrate and publish](https://github.com/scieloorg/opac_5/wiki/Upload-%E2%80%90-migration-process)
 
 # What to backup
