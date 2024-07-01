@@ -1,4 +1,5 @@
 _Translation: Lilian Calò, 04-Mar-2024_
+Update: Development, 01-Jul-2024
 
 # What is this document?
 The purpose of this document is to present the procedures for installing and configuring the Site and Upload applications in the production environment using Docker with the Rocky Linux 9.3 operating system.
@@ -142,19 +143,19 @@ mkdir opac_5
 3. Open a terminal in the newly created folder and download GitHub’s opac_5 application. Access the link: https://github.com/scieloorg/opac_5/releases, check the latest version.
 
 ```console
-wget https://github.com/scieloorg/opac_5/archive/refs/tags/v5.3.2.zip
+wget https://github.com/scieloorg/opac_5/archive/refs/tags/v5.5.2.zip
 ```
 
-4. Unzip the v5.3.2.zip file
+4. Unzip the v5.5.2.zip file
 
 ```console
-unzip v5.3.2.zip
+unzip v5.5.2.zip
 ```
 
-5. After unzipping the v5.3.2.zip file, a folder called opac_5-5.3.2 will be created. We recommend renaming it opac_5 to simplify access and organization:
+5. After unzipping the v5.5.2.zip file, a folder called opac_5-5.5.2 will be created. We recommend renaming it opac_5 to simplify access and organization:
 
 ```console
-mv opac_5-5.3.2 opac_5
+mv opac_5-5.5.2 opac_5
 ```
 
 6. Enter the opac_5 folder that was created after the clone:
@@ -222,24 +223,24 @@ mkdir upload
 3. Open a terminal in the newly created folder and download the application upload from GitHub. Access the link https://github.com/scieloorg/scms-upload/releases, check the latest version.
 #  (link for the latest version) 
 ```console
-wget https://github.com/scieloorg/scms-upload/archive/refs/tags/v2.3.4.zip
+wget https://github.com/scieloorg/scms-upload/archive/refs/tags/v2.3.6.zip
 ```
 4. Unzip the upload_latest.zip file
 ```console
-unzip v2.3.4.zip
+unzip v2.3.6.zip
 ```
 
-5. After unzipping the v2.3.4.zip file, a folder called scms-upload-v2.3.4 will be created
+5. After unzipping the v2.3.6.zip file, a folder called scms-upload-v2.3.6 will be created
 
-6. Copy the content of scms-upload-v2.3.4 into the existing upload folder.
+6. Copy the content of scms-upload-v2.3.6 into the existing upload folder.
 
 ```console
-cp -r scms-upload-2.3.4/* upload
+cp -r scms-upload-2.3.6/* upload
 
 ```
 
 ```console
-rm -rf scms-upload-2.3.4
+rm -rf scms-upload-2.3.6
 ```
 
 8. Enter the upload folder that was created after the clone:
