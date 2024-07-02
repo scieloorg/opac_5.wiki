@@ -407,8 +407,8 @@ Example values for the New Websites Configurations fields:
 ## Pid Provider configuration
 1. Access the Pid Provider config menu
 2. Fill in the configuration data for the Pid Provider to be supplied for each collection and the specific user 
-- XML Post URI: URL for sending XML. `http://core.scielo.org/api/v2/pid/pid_provider/`
-- Get Token URI: URL to obtain the token. `http://core.scielo.org/api/v2/auth/token/`
+- XML Post URI: URL for sending XML. `https://core.scielo.org/api/v2/pid/pid_provider/`
+- Get Token URI: URL to obtain the token. `https://core.scielo.org/api/v2/auth/token/`
 - API Username: API user. We will provide an username and password, by providing an impersonal e-mail
 - API Password: API password
 
