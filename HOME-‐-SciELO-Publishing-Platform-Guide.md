@@ -4,5 +4,5 @@
 
 [Upload application configuration](https://github.com/scieloorg/opac_5/wiki/Upload-application-configuration)
 
-[Upload application user guide](https://github.com/scieloorg/opac_5/wiki/Upload-v2.4.x--user-guide)
+[Upload application user guide - Migration tasks](https://github.com/scieloorg/opac_5/wiki/Upload-v2.4.x--%E2%80%90-tasks)
 
