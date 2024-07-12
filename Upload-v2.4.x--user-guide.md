@@ -1,3 +1,8 @@
+Update: Development team, 12-Jul-2024
+
+Back to [Home - SciELO Publishing Platform Guide](https://github.com/scieloorg/opac_5/wiki/HOME-%E2%80%90-SciELO-Publishing-Platform-Guide)
+
+
 ## Start task
 
 Once everything is set up, create the start task which will create all the tasks that will carry out the migration and publication:
