@@ -1,5 +1,7 @@
 _Translation: Lilian Calò, 04-Mar-2024_
-Update: Development, 01-Jul-2024
+Update: Development team, 12-Jul-2024
+
+[Back to HOME] (https://github.com/scieloorg/opac_5/wiki/HOME-%E2%80%90-SciELO-Publishing-Platform-Guide)
 
 # What is this document?
 The purpose of this document is to present the procedures for installing and configuring the Site and Upload applications in the production environment using Docker with the Rocky Linux 9.3 operating system.
@@ -202,7 +204,7 @@ Create a super user
 flask --app=opac/app.py create_superuser
 ```
 
-Access the restricted area http://localhost:8000/admin or the address configured in Nginx.
+Access the restricted area http://www.scielo.xxx/admin (localhost:8000) or the address configured in Nginx.
 
 Create a user with an impersonal email address to update the website's content. This information will be requested when configuring the Upload application.
 
@@ -276,7 +278,7 @@ MINIO_ROOT_USER=
 MINIO_ROOT_PASSWORD=
 ```
 
-2. Create the access keys for the Restful API. To do it, go to http://localhost:9001, enter the user and password configured in the .envs/.production/.minio file. The access keys will be used to configure the Upload application.
+2. Create the access keys for the Restful API. To do it, go to https://minio.scielo.xxx (localhost:9001), enter the user and password configured in the .envs/.production/.minio file. The access keys will be used to configure the Upload application.
 
 <img alt="image" src="https://github.com/scieloorg/opac_5/assets/505143/b007bc03-3442-449c-a8a5-873b30b23ee6">
 
@@ -325,94 +327,6 @@ Configure the web server according to the sections on Configuring Nginx
 Access the application. 
 
 
-## Access the upload.scielo.xxx
-Access the address configured on the web server: https://upload.scielo.xxx/admin (address configured in Nginx).
-
-
-## Configuring the Upload application
-
-<img width="185" alt="image" src="https://github.com/scieloorg/opac_5/assets/505143/dde50887-cc1d-43dd-9bf5-bd0093f0f651">
-
-Figure 5. Menu
-
-### Collections
-
-1. Create a collection by going to Collections > Collections in the menu:
-
-2. Fill in the collection acronym, e.g., scl, mex, chl, cri, cub etc. Consult https://articlemeta.scielo.org/api/v1/collection/identifiers/ (acron value)
-
-### Websites
-
-1. Go to the New Websites Configurations menu.
-
-2. Fill in the SciELO website configuration data
-- Collection: collection, record just created in the previous step
-- Website URL: domain of the new website (QA or public website)
-- Purpose: selects between QA site or public website 
-- Article API URL: URL to the website's API for depositing articles 
-- Issue API URL:  URL to the website's API for depositing issues
-- Journal API URL:  URL to the website's API for depositing journals
-- Get token API URL: URL to get authorization token for website API 
-- Api username: Username to obtain token (Must be created by the public website's administrative area (opac_5))
-- Api password: User password to obtain token
-
-
-Example values for the New Websites Configurations fields:
-
-```
-- Collection: cri
-- Website URL: "http://qa.scielo.xxx"
-- Purpose: "QA"
-- Article API URL: "http://qa.scielo.xxx/api/v1/article"
-- Issue API URL: "http://qa.scielo.xxx/api/v1/issue"
-- Journal API URL: "http://qa.scielo.xxx/api/v1/journal"
-- Get token API URL: "http://qa.scielo.xxx/api/v1/auth"
-- Api username: "api@scielo.xxx"
-- Api password: "api"
-- enabled: false
-```
-
-### Files Storage (MinIO)
-
-1. Go to the Files Storage (MinIO) settings menu 
-
-2. Fill in the Files Storage configuration data
-- Name: Give a name to identify this minio website
-- URL: However, if MinIO is as a service in the container stack, complete with the address configured in the web server (nginx)
-- Bucket root: Bucket name, e.g., scielo
-- Bucket app subdir: Subfolder for the bucket, e.g., website
-- Access key: Access key for File Storage  (created according to Minio’s procedure)
-- Secret key: Secret key for File Storage (created according to Minio’s procedure)
-- Secure: not checked (if it is still without SSL configuration); checked (with SSL configuration is already done); 
-
-### Classic website configuration
-
-1. Go to the Classic website configurations menu
-2. Map each of the classic website folders mentioned below. Read '[Creating access to classic website folders](https://github.com/scieloorg/opac_5/wiki/SciELO-Publishing-Platform-Implementation-Guide/#creating-access-to-classic-website-folders)' 
-3. Fill in the Website configuration data. Note `/scielo_www` corresponds to `scielo/www` (path to classic website folders).
-- Collection: Name of the collection 
-- Title path: Website path to Title (/scielo_www/new_platform/bases_for_upload/title.id)
-- Issue path: Website path to Issue (/scielo_www/new_platform/bases_for_upload/issue.id)
-- Serial path: Website path to Serial (/scielo_www/new_platform/bases_for_upload/serial)
-- Cisis path: Website path to Cisis (this will become unnecessary with the existence of .id files)
-- Bases work path: Website path to the Bases folder (/scielo_www/new_platform/bases_for_upload/bases-work)
-- Bases pdf path: Website path to the PDF folder (/scielo_www/bases/pdf)
-- Bases translation path: Website path to the translation folder (/scielo_www/bases/translation)
-- Bases XML path: Website path to the XML folder (/scielo_www/bases/xml)
-- Htdocs img revistas path: Website path to images (/scielo_www/htdocs/img/revistas)
-
-**Note:** The `*.id` files are the databases files from classic website which were converted from `*.mst` and `*.xrf` files.
-
-
-## Pid Provider configuration
-1. Access the Pid Provider config menu
-2. Fill in the configuration data for the Pid Provider to be supplied for each collection and the specific user 
-- XML Post URI: URL for sending XML. `https://core.scielo.org/api/v2/pid/pid_provider/`
-- Get Token URI: URL to obtain the token. `https://core.scielo.org/api/v2/auth/token/`
-- API Username: API user. We will provide an username and password, by providing an impersonal e-mail
-- API Password: API password
-
-
 ## Monitoring container executions
 
 ```console
@@ -428,21 +342,6 @@ This command can be applied to all container names:
 - upload_production_postgres
 - upload_production_redis
 
-
-## Start task
-
-Once everything is set up, create the start task which will create all the tasks that will carry out the migration and publication:
-1. Go to the menu item Task > Periodic Tasks
-2. Click on Add Periodic task 
-3. Create a task called Start
-3. The task name field must contain the value: bigbang.tasks.task_start 
-4. Add a schedule in the field: Crontab Schedule
-5. In the Keyword Arguments field, add the value: `{"enable": false}`. With this value, the tasks have to be executed manually. With `{"enable": true}`, the tasks are expected to run automatically at the scheduled time. Initially we'll use `{"enable": false}`
-6. Click on "Run" button, to execute the start task and get all the tasks created
-
-## Migration and publication tasks
-
-[How to migrate and publish](https://github.com/scieloorg/opac_5/wiki/Upload-%E2%80%90-migration-process)
 
 # What to backup
 OPAC
