@@ -11,7 +11,7 @@ git pull
 
 Get the latest Docker image by running this command:
 ```console
-make update
+make update compose=production.yml
 ```
 
 # Upload
@@ -28,5 +28,5 @@ git pull
 
 Get the latest Docker image by running this command:
 ```console
-make update
+make update compose=production.yml
 ```
