@@ -1,3 +1,15 @@
+## Start task
+
+Once everything is set up, create the start task which will create all the tasks that will carry out the migration and publication:
+1. Go to the menu item Task > Periodic Tasks
+2. Click on Add Periodic task 
+3. Create a task called Start
+3. The task name field must contain the value: bigbang.tasks.task_start 
+4. Add a schedule in the field: Crontab Schedule
+5. In the Keyword Arguments field, add the value: `{"user_id": 1, "enable": false}`. Changing false to true will make the task scheduled an will be ran frequently.
+6. Remove the check of Enable field
+7. Click on "Run" button, to execute the start task and get all the tasks created
+
 
 ## Migration and publication tasks
 
