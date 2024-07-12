@@ -35,3 +35,12 @@ Get the latest Docker image by running this command:
 ```console
 make update compose=production.yml
 ```
+
+Database migration may be required.
+Repeat the following commands until you are informed that all migrations have been applied.
+During this process, other different commands may be requested. If so, also execute them in the django container.
+
+```console
+make django_makemigrations compose=production.yml
+make django_migrate compose=production.yml
+```
