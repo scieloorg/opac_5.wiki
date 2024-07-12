@@ -2,5 +2,7 @@
 
 [How to update opac_5 and upload](https://github.com/scieloorg/opac_5/wiki/How-to-update-opac_5-and-upload)
 
+[Upload application configuration](https://github.com/scieloorg/opac_5/wiki/Upload-application-configuration)
+
 [Upload application user guide](https://github.com/scieloorg/opac_5/wiki/Upload-v2.4.x--user-guide)
 
