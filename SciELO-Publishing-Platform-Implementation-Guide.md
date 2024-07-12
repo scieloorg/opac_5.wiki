@@ -1,7 +1,7 @@
 _Translation: Lilian Calò, 04-Mar-2024_
 Update: Development team, 12-Jul-2024
 
-[Back to HOME] (https://github.com/scieloorg/opac_5/wiki/HOME-%E2%80%90-SciELO-Publishing-Platform-Guide)
+[Back to HOME](https://github.com/scieloorg/opac_5/wiki/HOME-%E2%80%90-SciELO-Publishing-Platform-Guide)
 
 # What is this document?
 The purpose of this document is to present the procedures for installing and configuring the Site and Upload applications in the production environment using Docker with the Rocky Linux 9.3 operating system.
