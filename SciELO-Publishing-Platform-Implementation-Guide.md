@@ -178,7 +178,7 @@ sudo chmod 775 -R .
 
 8. Inside the opac_5 folder, run the following command to start the application using Docker and docker-compose. This command will upload the OPAC application services
 ```console
-docker-compose -f docker-compose.yml up -d
+make up compose=docker-compose.yml
 ```
 
 9. Configure nginx
