@@ -262,10 +262,10 @@ sudo chown -R user:group .
 sudo chmod 775 -R .
 ```
 
-10. To update the upload, just perform the build again.
+10. ## To update or upload new versions, simply run the update command below.
 
 ```console
-make build_no_cache compose=production.yml
+make update compose=production.yml
 ```
 
 ## MinIO configuration
