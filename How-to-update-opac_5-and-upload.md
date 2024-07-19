@@ -15,9 +15,16 @@ git pull
 ```
 
 Get the latest Docker image by running this command:
+
+```console
+make update compose=docker-compose.yml
+```
+or
+
 ```console
 make update COMPOSE_DEV=docker-compose.yml
 ```
+
 
 ## How to update Upload
 
