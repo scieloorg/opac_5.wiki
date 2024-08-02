@@ -8,6 +8,13 @@
 [How to update opac_5 and upload](https://github.com/scieloorg/opac_5/wiki/How-to-update-opac_5-and-upload)
 
 
+#### Web site (opac)
+
+- gestão de about
+- gestão de internacionalização
+- gestão de notícias
+- gestão do logo
+ 
 #### Upload application
 
 [Configuration](https://github.com/scieloorg/opac_5/wiki/Upload-application-configuration)
