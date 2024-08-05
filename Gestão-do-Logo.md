@@ -23,7 +23,7 @@ Pós criado um novo registro é possível ter o caminho da imagem clicando na co
 
 ![Screenshot 2024-08-05 at 17 45 42](https://github.com/user-attachments/assets/3e5dad68-0053-4333-a039-25cc70c99638)
 
-**Importante: ** É possível ter imagem por idioma. 
+**Importante:** É possível ter imagem por idioma. 
 
 Para alterar o logo, altere o registro de coleção: 
 
