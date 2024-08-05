@@ -10,7 +10,7 @@
 
 #### Web site (opac)
 
-- gestão de about
+- [gestão de about](https://github.com/scieloorg/opac_5/wiki/gestao-do-sobre)
 - gestão de internacionalização
 - gestão de notícias
 - gestão do logo
