@@ -10,7 +10,7 @@
 
 #### Web site (opac)
 
-- [Gestão de about](https://github.com/scieloorg/opac_5/wiki/Gestao-do-Sobre)
+- [Gestão de sobre](https://github.com/scieloorg/opac_5/wiki/Gestao-do-Sobre)
 - [Gestão de Internacionalização](https://github.com/scieloorg/opac_5/wiki/Gestão-de-Internacionalização)
 - [Gestão de Notícias](https://github.com/scieloorg/opac_5/wiki/Gestão-de-Notícias)
 - [Gestão do Logo](https://github.com/scieloorg/opac_5/wiki/Gestão-do-Logo)
