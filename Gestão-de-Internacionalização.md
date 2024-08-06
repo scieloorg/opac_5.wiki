@@ -82,7 +82,8 @@ make compile_messages
 compila as traduções dos .po em arquivos .mo prontos para serem utilizados
 
 Resultado desse comando: 
-![Screenshot 2024-08-05 at 16 40 40](https://github.com/user-attachments/assets/7607ca99-417e-4799-9128-e695ed48a12d)
 
 
+
+![Screenshot 2024-08-05 at 16 44 32](https://github.com/user-attachments/assets/5c8f4df0-9117-4fb9-8ef4-2d2e5fb7da81)
 
