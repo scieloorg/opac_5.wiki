@@ -33,17 +33,17 @@ msgstr ""
 
 Repare que é colocado uma _msgid_ que é o **id** da tradução e o _msgstr_ é o valor traduzido.
 
-Na prática para criarmos novas traduções, seria executar os seguinte comandos: 
+Na prática, a criação de novas traduções é possível a partir da execução dos seguinte comandos: 
 
 
-Criando um catalog de um novo idioma: 
+Criando um _catalog_ de um novo idioma: 
 
 ```
 make create_catalog    
 
 ```             
 
-cria o catalogo para o idioma definido pela variável LANG, a partir das strings: opac/webapp/translations/messages.pot executar: $LANG=en make create_catalog
+cria o catálogo para o idioma definido pela variável LANG, a partir das strings: opac/webapp/translations/messages.pot executar: $LANG=en make create_catalog
 
 Com a variável de ambiente é possível rodar o seguinte comando: 
 
@@ -52,13 +52,13 @@ export LANG=pt && make create_catalog
 
 ```
 
-O resultado desse comando é um novo arquivo abaixo da pasta translations: 
+O resultado desse comando é a criação de um novo arquivo na pasta _translations_: 
 
 
 ![Screenshot 2024-08-05 at 16 38 50](https://github.com/user-attachments/assets/c882c03a-2297-4b81-aa3b-24549380c0f3)
 
 
-Após a criação de uma novo catalogo é possível rodar os comandos de atualização das traduções: 
+Após a criação de um novo catálogo, é possível executar os comandos de atualização das traduções: 
 
 ```
 make update_catalog
@@ -71,7 +71,7 @@ Resultado desse comando:
 ![Screenshot 2024-08-05 at 16 40 40](https://github.com/user-attachments/assets/e632dbc1-aeae-4049-b72b-be5b0983be24)
 
 
-Para otimização da leitura desses arquivos pela aplicação existe o conceito de compilar as mensagens
+Para otimização da leitura desses arquivos pela aplicação existe o conceito de compilar as mensagens.
 
 Comando para ser executado pós tradução das mensagens: 
 
