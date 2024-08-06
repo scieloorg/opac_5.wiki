@@ -1,8 +1,8 @@
 Update: Development team, 05-Ago-2024
 
-Para realiza a internacionalização do site é necessário que seja criado os arquivos responsáveis pelo armazenamento das traduções. 
+Para realizar a internacionalização do _site_ é necessária a criação de um conjunto de arquivos que serão responsáveis pelo armazenamento das traduções. 
 
-Esses arquivo são arquivos .po que segue o seguinte formato: 
+Esses arquivos apresentam a extensão .po e devem atendem ao seguinte padrão: 
 
 ```
 # FIRST AUTHOR <email@address>, YEAR.
