@@ -17,7 +17,7 @@ Exemplo de página que faz parte do "Sobre o SciELO":
 
 Note que há somente uma página sem o acrônimo do periódico, portanto faz parte do "Sobre o SciELO", as demais são páginas para os periódicos que fazem parte do "Sobre o periódico". 
 
-Nessa área é possível cadastra novas páginas ao clicar "create": 
+Nessa área é possível cadastra novas páginas ao clicar "Create": 
 
 ![Screenshot 2024-08-05 at 15 36 46](https://github.com/user-attachments/assets/00006293-f877-43e2-b505-14d36ff8f4e6)
 
