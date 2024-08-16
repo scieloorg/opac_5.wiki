@@ -10,7 +10,9 @@ Dentro dessa pasta é possível obter os arquivos de tradução atualmente dos s
 
 ### Opcões para o processo de tradução
 
-#### Realizar a cópia dos arquivos de tradução através da cópia do projeto no github (_Nesse caso é necessário está com infraestrutura do git instalado na máquina e com um conhecimento prévio sobre git._)
+#### Realizar a cópia dos arquivos de tradução através da cópia do projeto no github 
+
+_Nesse caso é necessário está com infraestrutura do git instalado na máquina e com um conhecimento prévio sobre git._
 
 > Esse procedimento é mais recomendado para desenvolvedores
 
