@@ -22,7 +22,7 @@ Realizar o clone do projeto no github
 
 Acessar a pasta **<PROJETO>/opac/webapp/translations**
 
-Eleger uma tradução existe ou criar uma nova(veja logo a baixo como definir um novo idioma no projeto, na seção: _Criando um _catalog_ de um novo idioma_)
+Eleger uma tradução existe ou criar uma nova(veja logo a baixo como definir um novo idioma no projeto, na seção: _Criando um _catalogo_ de um novo idioma_)
 
 Para entender mais sobre o formato dos arquivos de tradução e como traduzir veja a seção: _Sobre os arquivos .po(arquivos de tradução)_
 
@@ -81,7 +81,7 @@ Repare que é colocado uma _msgid_ que é o **id** da tradução e o _msgstr_ é
 Na prática, a criação de novas traduções é possível a partir da execução dos seguinte comandos: 
 
 
-Criando um _catalog_ de um novo idioma: 
+Criando um _catalogo_ de um novo idioma: 
 
 ```
 make create_catalog    
