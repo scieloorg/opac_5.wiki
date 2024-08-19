@@ -162,7 +162,7 @@ Para editar o arquivo diretamente no github é necessário ter uma conta no gith
 
 Realizar a tradução do arquivo .po 
 
-Após a concluído a tradução enviar um e-mail solicitando a incorporação da tradução ou de um novo idioma, para criar um novo idioma veja a seção: _Criando um _catalog_ de um novo idioma_) 
+Após a concluído a tradução enviar um e-mail solicitando a incorporação da tradução.
 
 
 
