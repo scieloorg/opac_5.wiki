@@ -36,6 +36,13 @@ Acessar a pasta https://github.com/scieloorg/opac_5/tree/master/opac/webapp/tran
 
 ![Screenshot 2024-08-16 at 07 32 10](https://github.com/user-attachments/assets/77c854f6-7ed2-4281-9e81-29cb4d3be8b6)
 
+Para editar o arquivo diretamente no github é necessário ter uma conta no github, veja o link com instruções para criar uma conta: https://docs.github.com/pt/get-started/start-your-journey/creating-an-account-on-github
+
+É possível editar o arquivo clicando no link de edição assim como mostra a imagem: 
+
+<img width="1797" alt="Screenshot 2024-08-19 at 07 28 07" src="https://github.com/user-attachments/assets/9d550398-a5c3-4790-83d9-0abc31a31906">
+
+
 Realiza a tradução do arquivo .po 
 
 Para entender mais sobre o formato dos arquivos de tradução e como traduzir veja a seção: _Sobre os arquivos .po(arquivos de tradução)_
