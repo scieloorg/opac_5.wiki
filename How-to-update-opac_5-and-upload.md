@@ -38,6 +38,22 @@ Get the updated files from repository by running this command:
 git pull
 ```
 
+Before update is important to store all the environment variables from folder opac_5/.envs/.production is exists, otherwise rename the folder opac_5/.envs/.production-template to opac_5/.envs/.production
+
+```console
+mv pac_5/.envs/.production-template pac_5/.envs/.production 
+```
+
+In this folder exists the following files: 
+
+
+![Screenshot 2024-09-18 at 16 48 57](https://github.com/user-attachments/assets/6b9195b6-436c-4d2f-a663-7dd9de7bbf99)
+
+All this files are environment variable.
+
+
+> Just after ensure the environment variable is set on this file execute the update command.
+
 Get the latest Docker image by running this command:
 ```console
 make update compose=production.yml
