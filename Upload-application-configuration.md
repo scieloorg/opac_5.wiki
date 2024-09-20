@@ -47,7 +47,7 @@ The result must be similar to
 {
   "exp": "Sat, 21 Sep 2024 08:31:15 GMT",
   "message": "Validated successfully",
-  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InJvYmVydGEudGFrZW5ha2FAc2NpZWxvLm9yZyIsImV4cCI6MTcyNjkwNzQ3NX0.hvvS_NTYM78HZ8KI0jaewRBdbEZuF4Sj_j_x2mjexWQ"
+  "token": "eyJhbG..."
 }
 ```
 
@@ -98,4 +98,20 @@ The result must be similar to
 - Get Token URI: URL to obtain the token. `https://core.scielo.org/api/v2/auth/token/`
 - API Username: API user. We will provide an username and password, by providing an impersonal e-mail
 - API Password: API password
+```
+
+To check if the configuration is correct, in the server in which Upload is installed, in the terminal:
+
+Change USERNAME and PASSWORD by the username and password registered on core.scielo.org.
+
+```
+curl -X POST https://core.scielo.org/api/v2/auth/token/ --data 'username=USERNAME&password=PASSWORD'
+```
+
+
+The result must be similar to 
+
+```
+{"refresh":"eyJhbG...","access":"eyJhbG..."}%
+
 ```
