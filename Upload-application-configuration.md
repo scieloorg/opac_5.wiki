@@ -24,15 +24,31 @@ Figure 1. Menu
 
 ```
 - Collection: (select the collection registered previously)
-- Website URL: "http://qa.scielo.xxx"
+- Website URL: "https://qa.scielo.xxx"
 - Purpose: "QA"
-- Article API URL: "http://qa.scielo.xxx/api/v1/article"
-- Issue API URL: "http://qa.scielo.xxx/api/v1/issue"
-- Journal API URL: "http://qa.scielo.xxx/api/v1/journal"
-- Get token API URL: "http://qa.scielo.xxx/api/v1/auth"
+- Article API URL: "https://qa.scielo.xxx/api/v1/article"
+- Issue API URL: "https://qa.scielo.xxx/api/v1/issue"
+- Journal API URL: "https://qa.scielo.xxx/api/v1/journal"
+- Get token API URL: "https://qa.scielo.xxx/api/v1/auth"
 - Api username: "upload.xxx"
 - Api password: "******"
 - enabled: false
+```
+
+To check if the configuration is correct, in the server in which Upload is installed, in the terminal, run:
+
+```
+curl --request POST https://qa.scielo.xxx/api/v1/auth -u "useremail:password"
+```
+
+The result must be similar to 
+
+```
+{
+  "exp": "Sat, 21 Sep 2024 08:31:15 GMT",
+  "message": "Validated successfully",
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InJvYmVydGEudGFrZW5ha2FAc2NpZWxvLm9yZyIsImV4cCI6MTcyNjkwNzQ3NX0.hvvS_NTYM78HZ8KI0jaewRBdbEZuF4Sj_j_x2mjexWQ"
+}
 ```
 
 ### Files Storage (MinIO)
@@ -42,8 +58,8 @@ Figure 1. Menu
 2. Fill in the Files Storage configuration data
 
 ```
-- Name: minio.scielo.xxx
-- URL: https://minio.scielo.xxx
+- Name: minio.scielo.xxx (any name to identify this instance)
+- Host: minio.scielo.xxx (domain without http or https, and no subdir)
 - Bucket root: upload
 - Access key: Access key for File Storage  (created according to Minio’s procedure)
 - Secret key: Secret key for File Storage (created according to Minio’s procedure)
