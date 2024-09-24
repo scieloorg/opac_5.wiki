@@ -25,7 +25,7 @@ _Update: Development team, 24-Set-2024_
 - [Gestão de Internacionalização](https://github.com/scieloorg/opac_5/wiki/Gestão-de-Internacionalização)
 - [Gestão de Notícias](https://github.com/scieloorg/opac_5/wiki/Gestão-de-Notícias)
 - [Gestão do Logo](https://github.com/scieloorg/opac_5/wiki/Gestão-do-Logo)
-- [Mudança de logo do website] https://github.com/scieloorg/opac_5/wiki/Procedimento-de-mudan%C3%A7a-do-logo-do-site
+- [Mudança de logo do website](https://github.com/scieloorg/opac_5/wiki/Procedimento-de-mudan%C3%A7a-do-logo-do-site)
 
 #### Upload application administration
 
