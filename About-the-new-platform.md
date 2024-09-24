@@ -28,7 +28,7 @@ A web interface developed using Python, HTML, Javascript and CSS, we are using a
 The database used is a non-relational database called MongoDB (https://www.mongodb.com/). Its main characteristic is that it is documental, storing data in a JSON structure, so there are no relational restrictions as there are with relational databases.
 
 
-# Upload application
+## Upload application
 System to support the workflow of migration, entry, publication of articles on the quality control website and the public website.
 
 Code repository: https://github.com/scieloorg/scms-upload
