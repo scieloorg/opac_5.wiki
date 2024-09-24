@@ -50,14 +50,14 @@ sudo chown -R user:group .
 sudo chmod 775 -R .
 ```
 
-# Configuration
-## E-mail service configuration
+## Configuration
+### E-mail service configuration
 Create the file .envs/.production/.django, using as a model https://github.com/scieloorg/scms-upload/blob/main/.envs/.production/.django, and completing the variables in the `EMAIL section`
 
-## Database configuration
+### Database configuration
 Create the file .envs/.production/.postgres, using as a model https://github.com/scieloorg/scms-upload/blob/main/.envs/.production/.postgres
 
-# Build
+## Build
 
 Inside the upload folder, execute the following command to start the application using Docker and docker-compose, this command will upload the Upload application services: 
 
@@ -66,20 +66,20 @@ docker login
 make build compose=production.yml
 ```
 
-# Create tables in the database
+## Create tables in the database
 
 Create the tables in the databases
 ```console
 make django_migrate compose=production.yml
 ```
-# Create user account for administrative area
+## Create user account for administrative area
 
 Create the administrator user in the database: 
 ```console
 make django_createsuperuser compose=production.yml
 ```
 
-# Initialize the application
+## Initialize the application
 ```console
 make up compose=production.yml
 ```
