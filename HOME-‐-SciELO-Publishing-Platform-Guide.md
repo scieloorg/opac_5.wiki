@@ -12,7 +12,7 @@ _Update: Development team, 24-Set-2024_
 - [MinIO](https://github.com/scieloorg/opac_5/wiki/MinIO-configuration)
 - [Access to the classic website](https://github.com/scieloorg/opac_5/wiki/Setting-access-to-the-classic-website-data-and-files)
 - [Upload application installation](https://github.com/scieloorg/opac_5/wiki/Upload-application-installation)
-- [Nginx configuration] https://github.com/scieloorg/opac_5/wiki/nginx-configuration
+- [Nginx configuration](https://github.com/scieloorg/opac_5/wiki/nginx-configuration)
 
 #### Update
 
