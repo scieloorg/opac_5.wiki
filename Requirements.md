@@ -50,3 +50,5 @@ Estimated total of 50 Gb for 10,000 articles:
   - Makefile: to start the application. The Makefile simplifies the execution of various Docker and docker-compose commands, which makes the application startup process faster and less prone to errors.
   - Docker and Docker-compose: Docker ensures the operational consistency of the application in different environments by packaging applications in isolated containers. Docker-Compose, in turn, is used to define and manage the execution of these containers. The settings required for this are detailed in a file called docker-compose.yml
   - git
+
+Back to [Table of Contents](https://github.com/scieloorg/opac_5/wiki/HOME-%E2%80%90-SciELO-Publishing-Platform-Guide)
