@@ -36,3 +36,4 @@ _Update: Development team, 24-Set-2024_
 #### Infrastructure
 
 - [Backup](https://github.com/scieloorg/opac_5/wiki/Backup)
+- [Monitoring container execution](https://github.com/scieloorg/opac_5/wiki/Monitoring-container-executions)
