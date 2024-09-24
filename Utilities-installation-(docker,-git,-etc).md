@@ -42,3 +42,5 @@ sudo usermod -aG docker $USER
 ```console
 sudo dnf install git 
 ```
+
+Back to [Table of Contents](https://github.com/scieloorg/opac_5/wiki/HOME-%E2%80%90-SciELO-Publishing-Platform-Guide)
