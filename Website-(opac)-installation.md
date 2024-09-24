@@ -1,0 +1,76 @@
+Back to [Table of Contents](https://github.com/scieloorg/opac_5/wiki/HOME-%E2%80%90-SciELO-Publishing-Platform-Guide)
+
+
+1. It is recommended that you create a user group and a specific user for the applications. Do not use the root user to avoid permission problems.
+2. Create a folder named opac_5.
+```console
+mkdir opac_5
+```
+
+3. Open a terminal in the newly created folder and download GitHub’s opac_5 application. Access the link: https://github.com/scieloorg/opac_5/releases, check the latest version. E.g.: v5.5.2
+
+```console
+wget https://github.com/scieloorg/opac_5/archive/refs/tags/v5.5.2.zip
+```
+
+4. Unzip the v5.5.2.zip file
+
+```console
+unzip v5.5.2.zip
+```
+
+5. After unzipping the v5.5.2.zip file, a folder called opac_5-5.5.2 will be created. We recommend renaming it opac_5 to simplify access and organization:
+
+```console
+mv opac_5-5.5.2 opac_5
+```
+
+6. Enter the opac_5 folder that was created after the clone:
+
+```console
+cd opac_5
+```
+
+7. Ensure that the folder has the appropriate group and user and guarantee read, write and execute permissions for the group and user. Avoid using root:root.
+
+```console
+sudo chown -R user:group .
+```
+
+```console
+sudo chmod 775 -R .
+```
+
+8. Inside the opac_5 folder, run the following command to start the application using Docker and docker-compose. This command will upload the OPAC application services
+```console
+make up compose=docker-compose.yml
+```
+
+9. Configure nginx
+
+After uploading the services, you can access the application via the configured address in nginx as the web server.
+
+10. Create user account for administrative area
+
+Access the para container in command line mode
+
+```console
+docker exec -ti opac_webapp_prod sh
+```
+
+Reset the database 
+```console
+flask --app=opac/app.py reset_dbsql
+```
+
+
+Create a super user 
+```console
+flask --app=opac/app.py create_superuser
+```
+
+Access the restricted area http://www.scielo.xxx/admin (localhost:8000 or the address configured in Nginx).
+
+Create a user with an impersonal email address to update the website's content. This information will be requested when configuring the Upload application.
+
+Back to [Table of Contents](https://github.com/scieloorg/opac_5/wiki/HOME-%E2%80%90-SciELO-Publishing-Platform-Guide)
