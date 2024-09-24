@@ -13,4 +13,25 @@ Figure 1. Applications and modules of the new platform
 
 Figure 2. Technologies adopted by the new platform 
 
+
+## SciELO website
+The SciELO OPAC application uses the following technologies:
+
+Code repository: https://github.com/scieloorg/opac_5
+
+
+### Web Interface 
+A web interface developed using Python, HTML, Javascript and CSS, we are using a framework in Python called Flask, more information about this framework is available at https://flask.palletsprojects.com/en/3.0.x/ 
+
+### Database
+
+The database used is a non-relational database called MongoDB (https://www.mongodb.com/). Its main characteristic is that it is documental, storing data in a JSON structure, so there are no relational restrictions as there are with relational databases.
+
+
+# Upload application
+System to support the workflow of migration, entry, publication of articles on the quality control website and the public website.
+
+Code repository: https://github.com/scieloorg/scms-upload
+
+
 Back to the [Table of Contents](https://github.com/scieloorg/opac_5/wiki/HOME-%E2%80%90-SciELO-Publishing-Platform-Guide)
