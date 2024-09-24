@@ -1,24 +1,37 @@
+_Update: Development team, 24-Set-2024_
 
-#### Installation
+#### Introduction
 
-[SciELO Publishing Platform Implementation Guide](https://github.com/scieloorg/opac_5/wiki/SciELO-Publishing-Platform-Implementation-Guide)
+- [About the new platform](https://github.com/scieloorg/opac_5/wiki/About-the-new-platform)
+- [Requirements](https://github.com/scieloorg/opac_5/wiki/Requirements)
+
+#### Installation / Configuration
+
+- [Utilities](https://github.com/scieloorg/opac_5/wiki/Utilities-installation-(docker,-git,-etc))
+- [Website (opac)](https://github.com/scieloorg/opac_5/wiki/Website-(opac)-installation)
+- [MinIO](https://github.com/scieloorg/opac_5/wiki/MinIO-configuration)
+- [Access to the classic website](https://github.com/scieloorg/opac_5/wiki/Setting-access-to-the-classic-website-data-and-files)
+- [Upload application installation](https://github.com/scieloorg/opac_5/wiki/Upload-application-installation)
+- [Nginx configuration] https://github.com/scieloorg/opac_5/wiki/nginx-configuration
 
 #### Update
 
-[How to update opac_5 and upload](https://github.com/scieloorg/opac_5/wiki/How-to-update-opac_5-and-upload)
+- [How to update opac_5 and upload](https://github.com/scieloorg/opac_5/wiki/How-to-update-opac_5-and-upload)
 
 
-#### Web site (opac)
+#### Web site (opac) administration
 
 - [Gestão de sobre](https://github.com/scieloorg/opac_5/wiki/Gestão-do-Sobre)
 - [Gestão de Internacionalização](https://github.com/scieloorg/opac_5/wiki/Gestão-de-Internacionalização)
 - [Gestão de Notícias](https://github.com/scieloorg/opac_5/wiki/Gestão-de-Notícias)
 - [Gestão do Logo](https://github.com/scieloorg/opac_5/wiki/Gestão-do-Logo)
  
-#### Upload application
+#### Upload application administration
 
-[Configuration](https://github.com/scieloorg/opac_5/wiki/Upload-application-configuration)
+- [Configuration](https://github.com/scieloorg/opac_5/wiki/Upload-application-configuration)
+- [Migration tasks](https://github.com/scieloorg/opac_5/wiki/Upload-v2.4.x--%E2%80%90-tasks)
+- [Interrupt the running tasks](https://github.com/scieloorg/opac_5/wiki/Upload-%E2%80%90-stop-the-running-tasks)
 
-[Migration tasks](https://github.com/scieloorg/opac_5/wiki/Upload-v2.4.x--%E2%80%90-tasks)
+#### Infrastructure
 
-[Interrupt the running tasks](https://github.com/scieloorg/opac_5/wiki/Upload-%E2%80%90-stop-the-running-tasks)
+- [Backup](https://github.com/scieloorg/opac_5/wiki/Backup)
