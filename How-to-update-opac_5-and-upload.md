@@ -38,10 +38,10 @@ Get the updated files from repository by running this command:
 git pull
 ```
 
-Before update is important to store all the environment variables from folder opac_5/.envs/.production is exists, otherwise rename the folder opac_5/.envs/.production-template to opac_5/.envs/.production
+Execute the following command to create `opac_5/.envs/.production`
 
 ```console
-mv pac_5/.envs/.production-template pac_5/.envs/.production 
+mv opac_5/.envs/.production-template opac_5/.envs/.production 
 ```
 
 In this folder exists the following files: 
