@@ -41,6 +41,10 @@ sudo chown -R user:group .
 sudo chmod 775 -R .
 ```
 
+```console
+mv opac_5/.envs/.production-template opac_5/.envs/.production 
+```
+
 8. Inside the opac_5 folder, run the following command to start the application using Docker and docker-compose. This command will upload the OPAC application services
 ```console
 make up compose=docker-compose.yml
