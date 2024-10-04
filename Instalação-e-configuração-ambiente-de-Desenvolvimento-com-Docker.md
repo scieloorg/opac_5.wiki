@@ -61,7 +61,7 @@ cd opac_5
 Dentro da pasta opac_5, executar o seguinte comando para iniciar a aplicação usando o Docker e o docker-compose: 
 
 ```console
-make up
+make up compose=docker-compose.yml
 ```
 
 ### Restore do banco de dados
