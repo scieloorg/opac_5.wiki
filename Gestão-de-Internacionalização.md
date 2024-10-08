@@ -1,4 +1,4 @@
-Update: Development team, 18-Ago-2024
+Update: Development team, 8-Oct-2024
 
 ### Introdução
 Este guia instrui como gerar os arquivos com os termos traduzíveis e como completá-los com as traduções
