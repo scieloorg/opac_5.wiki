@@ -143,6 +143,23 @@ msgstr "Ação"
 Após finalizado a tradução, abrir um solicitação de incorporação ("Pull Request") dessa alteração no projeto. 
 
 
+### Como adicionar um novo idioma na interface
+
+Após realizado todos os procedimentos de criação dos arquivos de tradução e possível habilitar um novo idioma na interface adicionando no arquivo de variável de ambiente _.flask_ uma nova entrada, veja: 
+
+Definição padrão do arquivo .flask para a variável OPAC_LANGUAGES
+
+```shell
+OPAC_LANGUAGES="{'pt_BR': 'Português','en': 'English','es': 'Español'}"
+```
+
+Para adicionar um novo idioma que previamente contenha suas traduções é necessário alterar essa variável, suponhamos que iremos adiciona o idioma Italiano, veja:
+
+```shell
+OPAC_LANGUAGES="{'pt_BR': 'Português','en': 'English','es': 'Español', 'it' 'Italian'}"
+```
+
+
 ### Como contribuir sem uso de git
 
 
