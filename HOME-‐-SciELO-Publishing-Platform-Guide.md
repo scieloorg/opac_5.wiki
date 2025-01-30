@@ -37,3 +37,8 @@ _Update: Development team, 24-Set-2024_
 
 - [Backup](https://github.com/scieloorg/opac_5/wiki/Backup)
 - [Monitoring container execution](https://github.com/scieloorg/opac_5/wiki/Monitoring-container-executions)
+
+#### Access logs and usage statistics
+- [Home - Usage Wiki](https://github.com/scieloorg/usage/wiki/)
+- [Log File Naming Conventions](https://github.com/scieloorg/usage/wiki/Log-File-Naming-Conventions)
+- [Expected Log File Content Format](https://github.com/scieloorg/usage/wiki/Log-Format)
