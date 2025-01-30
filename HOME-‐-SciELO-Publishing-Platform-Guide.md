@@ -37,3 +37,15 @@ _Update: Development team, 24-Set-2024_
 
 - [Backup](https://github.com/scieloorg/opac_5/wiki/Backup)
 - [Monitoring container execution](https://github.com/scieloorg/opac_5/wiki/Monitoring-container-executions)
+
+#### Access count and logs / Contagem de acessos e logs / Conteo de accesos y registros
+
+- **Log file naming conventions / Convenções de nomes de logs / Convenciones de nomenclatura de logs**
+    - [English](https://github.com/scieloorg/usage/wiki/Log-File-Naming-Conventions)
+    - [Portuguese](https://github.com/scieloorg/usage/wiki/Log-File-Naming-Conventions-pt-BR)
+    - [Spanish](https://github.com/scieloorg/usage/wiki/Log-File-Naming-Conventions-es)
+
+- **Log file content format / Formato de conteúdo de logs / Formato del contenido de los logs**
+    - [English](https://github.com/scieloorg/usage/wiki/Log-Format)
+    - [Portuguese](https://github.com/scieloorg/usage/wiki/Log-Format-pt-BR)
+    - [Spanish](https://github.com/scieloorg/usage/wiki/Log-Format-es)
