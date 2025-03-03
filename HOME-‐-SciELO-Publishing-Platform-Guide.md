@@ -1,4 +1,4 @@
-_Update: Development team, 24-Set-2024_
+_Update: Development team, 03-Mar-2025_
 
 #### Introduction
 
@@ -43,7 +43,7 @@ _Update: Development team, 24-Set-2024_
 - [Log File Naming Conventions](https://github.com/scieloorg/usage/wiki/Log-File-Naming-Conventions)
 - [Expected Log File Content Format](https://github.com/scieloorg/usage/wiki/Log-Format)
 
-#### Validating log files with the SciELO Log Validator
+#### How to validate log files with SciELO Log Validator
 - [Home](https://github.com/scieloorg/scielo_log_validator/wiki/)
 - [Installation](https://github.com/scieloorg/scielo_log_validator/wiki/Installation)
 - [Command-line Usage](https://github.com/scieloorg/scielo_log_validator/wiki/Command-Line-Usage)
