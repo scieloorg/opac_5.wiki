@@ -42,3 +42,9 @@ _Update: Development team, 24-Set-2024_
 - [Home - Usage Wiki](https://github.com/scieloorg/usage/wiki/)
 - [Log File Naming Conventions](https://github.com/scieloorg/usage/wiki/Log-File-Naming-Conventions)
 - [Expected Log File Content Format](https://github.com/scieloorg/usage/wiki/Log-Format)
+
+#### Validating log files with the SciELO Log Validator
+- [Home](https://github.com/scieloorg/scielo_log_validator/wiki/)
+- [Installation](https://github.com/scieloorg/scielo_log_validator/wiki/Installation)
+- [Command-line Usage](https://github.com/scieloorg/scielo_log_validator/wiki/Command-Line-Usage)
+- [Usage as a Python Library](https://github.com/scieloorg/scielo_log_validator/wiki/Usage-As-A-Python-Library)
