@@ -3,7 +3,7 @@ Update: Development team, 07-Apr-2025
 
 Back to [Table of Contents](https://github.com/scieloorg/opac_5/wiki/HOME-%E2%80%90-SciELO-Publishing-Platform-Guide)
 
-## Convertion of .mst and .xref files to .id
+## Conversion of .mst and .xref files to .id
 
 1. Access the main folder of your Classic SciELO server
 
