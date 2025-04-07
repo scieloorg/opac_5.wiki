@@ -13,7 +13,7 @@ _Update: Development team, 03-Mar-2025_
 - [Access to the classic website](https://github.com/scieloorg/opac_5/wiki/Setting-access-to-the-classic-website-data-and-files)
 - [Upload application installation](https://github.com/scieloorg/opac_5/wiki/Upload-application-installation)
 - [Nginx configuration](https://github.com/scieloorg/opac_5/wiki/nginx-configuration)
-
+- [Static Files to Docker Volume](https://github.com/scieloorg/opac_5/wiki/How-to-transferer-static-files-from-the-host-to-a-docker-volume)
 #### Update
 
 - [How to update opac_5 and upload](https://github.com/scieloorg/opac_5/wiki/How-to-update-opac_5-and-upload)
