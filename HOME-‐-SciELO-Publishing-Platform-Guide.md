@@ -16,7 +16,7 @@ _Update: Development team, 03-Mar-2025_
 #### Update
 
 - [How to update opac_5 and upload](https://github.com/scieloorg/opac_5/wiki/How-to-update-opac_5-and-upload)
-- [Static Files to Docker Volume](https://github.com/scieloorg/opac_5/wiki/How-to-transferer-static-files-from-the-host-to-a-docker-volume)
+- [Special instructions for Upload previous to v2.7.4](https://github.com/scieloorg/opac_5/wiki/How-to-transferer-static-files-from-the-host-to-a-docker-volume#special-instructions-to-update-upload)
 
 
 #### Web site (opac) administration
