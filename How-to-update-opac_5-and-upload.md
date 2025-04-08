@@ -84,7 +84,7 @@ make update COMPOSE_DEV=docker-compose.yml
 
 ## How to update Upload
 
-**ATTENTION**: Special instructions to update Upload **v2.7.4 and previous** versions.
+**ATTENTION**: Special instructions to update Upload which version is **previous to v2.7.4**.
 
 
 Access the application folder where Upload was installed by running this command:
