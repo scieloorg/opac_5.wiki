@@ -3,7 +3,9 @@ Update: Development team, 07-Abr-2025
 Back to [Home - SciELO Publishing Platform Guide](https://github.com/scieloorg/opac_5/wiki/HOME-%E2%80%90-SciELO-Publishing-Platform-Guide)
 
 ## How to update Opac_5
-## Before update the Opac_5 generate the backup of the MongoBD by running the command:
+## How to create a backup of MongoBD
+
+**Before update the Opac_5 generate the backup of the MongoBD by running the command:**
 
 ```
 make mongodb_backup compose=docker-compose.yml
