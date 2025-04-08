@@ -15,8 +15,8 @@ _Update: Development team, 08-Abr-2025_
 - [Nginx configuration](https://github.com/scieloorg/opac_5/wiki/nginx-configuration)
 #### Update
 
-- [How to update opac_5 and upload](https://github.com/scieloorg/opac_5/wiki/How-to-update-opac_5-and-upload)
-- [Special instructions for Upload previous to v2.7.4](https://github.com/scieloorg/opac_5/wiki/How-to-transferer-static-files-from-the-host-to-a-docker-volume#special-instructions-to-update-upload)
+- [How to update opac_5 and upload](https://github.com/scieloorg/opac_5/wiki/How-to-update-opac_5-and-upload) - _Update: Development team, 07-Abr-2025_
+- [Special instructions for Upload previous to v2.7.4](https://github.com/scieloorg/opac_5/wiki/How-to-transferer-static-files-from-the-host-to-a-docker-volume#special-instructions-to-update-upload) - _Update: Development team, 07-Abr-2025_
 
 
 #### Web site (opac) administration
@@ -35,7 +35,7 @@ _Update: Development team, 08-Abr-2025_
 
 #### Infrastructure
 
-- [Backup](https://github.com/scieloorg/opac_5/wiki/Backup)
+- [Backup](https://github.com/scieloorg/opac_5/wiki/Backup) - _Update: Development team, 07-Abr-2025_
 - [Monitoring container execution](https://github.com/scieloorg/opac_5/wiki/Monitoring-container-executions)
 
 #### Access logs and usage statistics
