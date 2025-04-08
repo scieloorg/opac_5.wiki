@@ -2,7 +2,7 @@ Update: Development team, 07-Abr-2025
 
 Back to [Home - SciELO Publishing Platform Guide](https://github.com/scieloorg/opac_5/wiki/HOME-%E2%80%90-SciELO-Publishing-Platform-Guide)
 
-
+## How to update Opac_5
 ## Before update the Opac_5 generate the backup of the MongoBD by running the command:
 
 ```
@@ -42,7 +42,8 @@ crontab -e
 Run daily at 2 AM. 
 
 
-## How to update Opac_5
+### Opac_5 update
+
 Access the application folder where Upload was installed by running this command:
 ```console
 cd opac_5
