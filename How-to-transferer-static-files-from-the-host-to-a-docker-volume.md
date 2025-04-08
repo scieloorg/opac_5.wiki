@@ -1,3 +1,8 @@
+
+# Special instructions to update Upload
+
+**Only need to update Upload application which version is previous to v2.7.4**
+
 This guide explains how to move files static from the host system to a docker volume, ensuring proper file permissions for the user running the service.
 
 ## 1. Create the Docker Volume
