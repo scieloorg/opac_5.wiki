@@ -85,6 +85,7 @@ make update COMPOSE_DEV=docker-compose.yml
 ## How to update Upload
 
 **ATTENTION**: Special instructions to update Upload which version is **previous to v2.7.4**.
+https://github.com/scieloorg/opac_5/wiki/How-to-transferer-static-files-from-the-host-to-a-docker-volume
 
 
 Access the application folder where Upload was installed by running this command:
