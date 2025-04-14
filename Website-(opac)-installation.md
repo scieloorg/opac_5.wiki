@@ -1,3 +1,5 @@
+_Update: Development team, 14-Abr-2025_
+
 Back to [Table of Contents](https://github.com/scieloorg/opac_5/wiki/HOME-%E2%80%90-SciELO-Publishing-Platform-Guide)
 
 
