@@ -10,7 +10,7 @@ mkdir opac_5
 3. Open a terminal in the newly created folder and download GitHub’s opac_5 application. Access the link: https://github.com/scieloorg/opac_5/releases, check the latest version. E.g.: v5.5.2
 
 ```console
-wget https://github.com/scieloorg/opac_5/archive/refs/tags/v5.5.2.zip
+git clone --branch v5.5.2 https://github.com/scieloorg/opac_5.git
 ```
 
 4. Unzip the v5.5.2.zip file
@@ -31,30 +31,29 @@ mv opac_5-5.5.2 opac_5
 cd opac_5
 ```
 
-7. Ensure that the folder has the appropriate group and user and guarantee read, write and execute permissions for the group and user. Avoid using root:root.
-
-```console
-sudo chown -R user:group .
-```
-
-```console
-sudo chmod 775 -R .
-```
-
-```console
-mv opac_5/.envs/.production-template opac_5/.envs/.production 
-```
-
-8. Inside the opac_5 folder, run the following command to start the application using Docker and docker-compose. This command will upload the OPAC application services
+7. Inside the opac_5 folder, run the following command to start the application using Docker and docker-compose. This command will upload the OPAC application services
 ```console
 make up compose=docker-compose.yml
 ```
 
-9. Configure nginx
+8. Ensure that the folder has the appropriate group and user and guarantee read, write and execute permissions for the group and user. Avoid using root:root. Use the make fix_perms to ensure the right permissions
+
+```console
+make fix_perms compose=docker-compose.yml
+```
+
+9. Set the env variables
+```console
+mv opac_5/.envs/.production-template opac_5/.envs/.production 
+```
+
+#### Importante: get all environment variable at: https://github.com/scieloorg/opac_5/tree/master/.envs/.production-template
+
+10. Configure nginx
 
 After uploading the services, you can access the application via the configured address in nginx as the web server.
 
-10. Create user account for administrative area
+11. Create user account for administrative area
 
 Access the para container in command line mode
 
