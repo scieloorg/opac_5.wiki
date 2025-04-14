@@ -1,4 +1,4 @@
-Update: Development team, 07-Abr-2025
+Update: Development team, 14-Abr-2025
 
 Back to [Home - SciELO Publishing Platform Guide](https://github.com/scieloorg/opac_5/wiki/HOME-%E2%80%90-SciELO-Publishing-Platform-Guide)
 
@@ -8,7 +8,7 @@ Back to [Home - SciELO Publishing Platform Guide](https://github.com/scieloorg/o
 **Before update the Opac_5 generate the backup of the MongoBD by running the command:**
 
 ```
-make mongodb_backup compose=docker-compose.yml
+make backup compose=docker-compose.yml
 ```
 
 This command will create a folder on the structure ../data_opac_prod/backups/`"%Y-%m-%d"`. 
@@ -23,7 +23,7 @@ The structure example:
 ## After the update the Opac_5 and if is necessary you can run the restore command: 
 
 ```
-make mongodb_restore compose=docker-compose.yml RESTORE_DATE=2025-03-28
+make restore compose=docker-compose.yml RESTORE_DATE=2025-03-28
 ```
 
 Look you can select the date to restore.
