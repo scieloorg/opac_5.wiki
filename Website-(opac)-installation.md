@@ -44,6 +44,20 @@ make up compose=docker-compose.yml
 make fix_perms compose=docker-compose.yml
 ```
 
+If have any permission problem use the command: 
+
+```console
+make check_perms compose=docker-compose.yml
+```
+
+to see the folders permissions.
+
+
+Look: 
+
+![Screenshot 2025-04-14 at 17 08 56](https://github.com/user-attachments/assets/f3691966-453f-46bd-adc9-a9927af2d0c2)
+
+
 9. Set the env variables
 ```console
 mv opac_5/.envs/.production-template opac_5/.envs/.production 
