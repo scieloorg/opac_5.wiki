@@ -1,8 +1,17 @@
-Update: Development team, 14-Abr-2025
+Update: Development team, 16-Abr-2025
 
 Back to [Home - SciELO Publishing Platform Guide](https://github.com/scieloorg/opac_5/wiki/HOME-%E2%80%90-SciELO-Publishing-Platform-Guide)
 
 ## How to update Opac_5
+
+## Update from version v5.9.7 or older - create a backup of SQLiteDB file
+
+**Before update the Opac_5 generate the backup of the SQLiteDB by running the command:**
+
+```
+docker compose cp -a opac_webapp:/tmp/opac.sqlite /tmp/opac.sqlite
+```
+
 ## How to create a backup of MongoBD
 
 **Before update the Opac_5 generate the backup of the MongoBD by running the command:**
