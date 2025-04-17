@@ -1,4 +1,4 @@
-_Update: Development team, 08-Abr-2025_
+_Update: Development team, 17-Abr-2025_
 
 #### Introduction
 
@@ -35,7 +35,7 @@ _Update: Development team, 08-Abr-2025_
 
 #### Infrastructure
 
-- [Backup](https://github.com/scieloorg/opac_5/wiki/Backup) - _Update: Development team, 07-Abr-2025_
+- [Backup](https://github.com/scieloorg/opac_5/wiki/Backup) - _Update: Development team, 16-Abr-2025_
 - [Monitoring container execution](https://github.com/scieloorg/opac_5/wiki/Monitoring-container-executions)
 
 #### Access logs and usage statistics
