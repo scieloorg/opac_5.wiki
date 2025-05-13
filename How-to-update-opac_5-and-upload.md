@@ -1,4 +1,4 @@
-Update: Development team, 17-Abr-2025
+Update: Development team, 13-May-2025
 
 Back to [Home - SciELO Publishing Platform Guide](https://github.com/scieloorg/opac_5/wiki/HOME-%E2%80%90-SciELO-Publishing-Platform-Guide)
 
@@ -135,6 +135,11 @@ cp -r scms-upload-2.7.7/* upload/.
 Access the application folder where Upload was installed by running this command:
 ```console
 cd upload
+```
+
+Make a database backup by running the command:
+```console
+make dump_data compose=production.yml
 ```
 
 > Just after ensure the environment variable is set on this file execute the update command.
