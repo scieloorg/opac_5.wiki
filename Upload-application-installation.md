@@ -1,5 +1,5 @@
 _Translation: Lilian Calò, 04-Mar-2024_
-Update: Development team, 24-Set-2024
+Update: Development team, 24-May-2025
 
 Back to [Table of Contents](https://github.com/scieloorg/opac_5/wiki/HOME-%E2%80%90-SciELO-Publishing-Platform-Guide)
 
@@ -16,15 +16,15 @@ mkdir upload
 4. Open a terminal in the newly created folder and download the application upload from GitHub. 
 
 ```console
-wget https://github.com/scieloorg/scms-upload/archive/refs/tags/v2.3.6.zip
+wget -O upload-v2.3.6.tar.gz https://github.com/scieloorg/scms-upload/archive/refs/tags/v2.3.6.tar.gz
 ```
 
-5. Unzip the upload_latest.zip file
+5. Extract files from upload_latest.zip file
 ```console
-unzip v2.3.6.zip
+tar -xvf upload-v2.3.6.tar.gz
 ```
 
-6. After unzipping the v2.3.6.zip file, a folder called scms-upload-v2.3.6 will be created
+6. After extracting from tar.gz file, a folder called scms-upload-v2.3.6 will be created
 
 7. Rename scms-upload-v2.3.6 to upload
 
