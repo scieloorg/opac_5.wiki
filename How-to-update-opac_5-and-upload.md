@@ -21,7 +21,7 @@ docker compose cp -a opac_webapp:/tmp/opac.sqlite /tmp/opac.sqlite
 
 ## How to create a backup of MongoBD
 
-**Before update the Opac_5, generate the backup of the MongoBD and SQLiteDB by running the command:**
+### Before update the Opac_5, generate the backup of the MongoBD and SQLiteDB by running the command:
 
 ```console
 make backup compose=docker-compose.yml
@@ -42,7 +42,7 @@ The structure example:
 **IMPORTANT**: Check if exists size on the files. 
 
 
-## After the update the Opac_5 and if is necessary you can run the restore command: 
+#### After the update the Opac_5 and if is necessary you can run the restore command: 
 
 ```
 make restore compose=docker-compose.yml RESTORE_DATE=2025-03-28
@@ -51,7 +51,7 @@ make restore compose=docker-compose.yml RESTORE_DATE=2025-03-28
 Look you can select the date to restore.
 
 
-## Scheduled daily backup
+### Scheduled daily backup
 
 To ensure that your data is always available for any emergency and for restoration, it is possible to schedule it daily as a guarantee.
 
@@ -68,88 +68,50 @@ Run daily at 2 AM.
 
 ### Opac_5 update
 
-Get the OPAC_5 version to update from repository by running this command (the v5.9.8 is used in this example):
-```console
-wget https://github.com/scieloorg/opac_5/archive/refs/tags/v5.9.8.tar.gz
-```
-
-Unpack OPAC version file:
-```console
-tar -xvf v5.9.8.tar.gz
-```
-
-Update OPAC_5 files, copying the files:
-```console
-cp -r opac_5-5.9.8/* opac_5/.
-```
-
-Access the application folder where Upload was installed by running this command:
+#### Access the application folder where Upload was installed by running this command:
 ```console
 cd opac_5
 ```
 
-Execute the following command to create `opac_5/.envs/.production`
+#### Check if the following files are up-to-date. The version v5.10.2 is used in this examples:
+* Makefile: https://raw.githubusercontent.com/scieloorg/opac_5/refs/tags/v5.10.2/Makefile
+* docker-compose.yml: https://raw.githubusercontent.com/scieloorg/opac_5/refs/tags/v5.10.2/docker-compose.yml
+* VERSION: https://raw.githubusercontent.com/scieloorg/opac_5/refs/tags/v5.10.2/VERSION
+
+#### Get the latest Docker image by running this command:
 
 ```console
-mv opac_5/.envs/.production-template opac_5/.envs/.production 
+make update_webapp compose=docker-compose.yml
 ```
-
-In this folder exists the following files: 
-
-![Screenshot 2024-09-18 at 16 48 57](https://github.com/user-attachments/assets/6b9195b6-436c-4d2f-a663-7dd9de7bbf99)
-
-All this files are environment variable.
-
-Get the latest Docker image by running this command:
-
-```console
-make update compose=docker-compose.yml
-```
-or
-
-```console
-make update COMPOSE_DEV=docker-compose.yml
-```
-
 
 ## How to update Upload
 
 **ATTENTION**: Special instructions to update Upload which version is **previous to v2.7.4**.
 https://github.com/scieloorg/opac_5/wiki/How-to-transferer-static-files-from-the-host-to-a-docker-volume
 
-Get the Upload version to update from repository by running this command (the v2.7.7 is used in this example):
-```console
-wget https://github.com/scieloorg/scms-upload/archive/refs/tags/v2.7.7.tar.gz
-```
-
-Unpack Upload version file:
-```console
-tar -xvf v2.7.7.tar.gz
-```
-
-Update Upload files, copying the files:
-```console
-cp -r scms-upload-2.7.7/* upload/.
-```
-
-Access the application folder where Upload was installed by running this command:
+### Access the application folder where Upload was installed by running this command:
 ```console
 cd upload
 ```
 
-Make a database backup by running the command:
+### Make a database backup by running the command:
 ```console
 make dump_data compose=production.yml
 ```
 
+### Check if the following files are up-to-date. The version v2.10.4 is used in this examples:
+* Makefile: https://raw.githubusercontent.com/scieloorg/scms-upload/refs/tags/v2.10.4/Makefile
+* production.yml: https://raw.githubusercontent.com/scieloorg/scms-upload/refs/tags/v2.10.4/production.yml
+* VERSION: https://raw.githubusercontent.com/scieloorg/scms-upload/refs/tags/v2.10.4/VERSION
+
 > Just after ensure the environment variable is set on this file execute the update command.
 
-Get the latest Docker image by running this command:
+### Get the latest Docker image by running this command:
 ```console
-make update compose=production.yml
+make update_webapp compose=production.yml
 ```
 
-Database migration may be required.
+### Database migration may be required.
 Repeat the following commands until you are informed that all migrations have been applied.
 During this process, other different commands may be requested. If so, also execute them in the django container.
 
