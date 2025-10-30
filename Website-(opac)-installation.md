@@ -2,6 +2,7 @@ _Update: Development team, 26-Mai-2025_
 
 Back to [Table of Contents](https://github.com/scieloorg/opac_5/wiki/HOME-%E2%80%90-SciELO-Publishing-Platform-Guide)
 
+# Install the OPAC
 
 1. It is recommended that you create a user group and a specific user for the applications. Do not use the root user to avoid permission problems.
 2. Create a folder named scielo.
@@ -69,7 +70,7 @@ Look:
 
 After uploading the services, you can access the application via the configured address in nginx as the web server.
 
-11. Create user account for administrative area
+## Create user account for administrative area
 
 Access the para container in command line mode
 
