@@ -43,7 +43,7 @@ O financiador estará agora disponível para ser associado às coleções.
 
 1. Na **navbar**, acesse:
    **Catálogo > Coleções**
-2. Localize a sua **coleção principal** (ou a coleção em que deseja exibir o financiador).
+2. Localize a sua **coleção principal**.
 3. Na linha da coleção, clique no ícone de edição (ícone de **caneta**).
 4. No formulário de edição da coleção, localize o campo **Sponsors**.
 5. No campo **Sponsors**, selecione o financiador criado anteriormente.
