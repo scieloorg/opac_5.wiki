@@ -49,13 +49,3 @@ O financiador estará agora disponível para ser associado às coleções.
 5. No campo **Sponsors**, selecione o financiador criado anteriormente.
    - Você pode adicionar mais de um financiador.
 6. Clique em **Salvar** para confirmar as alterações da coleção.
-
----
-
-### Resumo do fluxo
-
-1. **Ativos > Imagem**: subir a logo do financiador e copiar a URL.
-2. **Catálogo > Financiador**: criar o objeto financiador usando a URL da logo.
-3. **Catálogo > Coleções**: editar a coleção e selecionar o financiador no campo **Sponsors**.
-
-Se quiser, posso transformar esse passo a passo em um mini manual com prints sugeridos (nomes de botões, rótulos de tela, etc.) para usar na sua documentação interna.
