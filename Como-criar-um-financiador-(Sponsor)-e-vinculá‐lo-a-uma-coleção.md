@@ -47,7 +47,7 @@ O financiador estará agora disponível para ser associado às coleções.
 3. Na linha da coleção, clique no ícone de edição (ícone de **caneta**).
 4. No formulário de edição da coleção, localize o campo **Sponsors**.
 5. No campo **Sponsors**, selecione o financiador criado anteriormente.
-   - Se o campo permitir múltiplos valores, você pode adicionar mais de um financiador.
+   - Você pode adicionar mais de um financiador.
 6. Clique em **Salvar** para confirmar as alterações da coleção.
 
 ---
