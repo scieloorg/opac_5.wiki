@@ -5,6 +5,7 @@ Abaixo está um passo a passo organizado e mais claro para criação de um **Fin
 ---
 
 ### 1. Fazer upload da imagem do financiador
+Acessar área administrativa `/admin`
 
 1. Na **navbar**, acesse:
    **Ativos > Imagem**
