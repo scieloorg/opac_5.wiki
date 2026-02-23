@@ -15,7 +15,7 @@ _Update: Technology team, 9-Apr-2025_
 - [Nginx configuration](https://github.com/scieloorg/opac_5/wiki/nginx-configuration)
 #### Update
 
-- [How to update opac_5 and upload](https://github.com/scieloorg/opac_5/wiki/How-to-update-opac_5-and-upload) - _Update: Technology team, 19-Aug-2025_
+- [How to update opac_5 and upload](https://github.com/scieloorg/opac_5/wiki/How-to-update-opac_5-and-upload) - _Update: Technology team, 23-Feb-2026_
 - [Special instructions for Upload previous to v2.7.4](https://github.com/scieloorg/opac_5/wiki/How-to-transferer-static-files-from-the-host-to-a-docker-volume#special-instructions-to-update-upload) - _Update: Technology team, 19-Aug-2025_
 
 
