@@ -1,4 +1,4 @@
-Update: Technology team, 19-Aug-2025
+Update: Technology team, 23-Feb-2026
 
 Back to [Home - SciELO Publishing Platform Guide](https://github.com/scieloorg/opac_5/wiki/HOME-%E2%80%90-SciELO-Publishing-Platform-Guide)
 
@@ -76,7 +76,9 @@ cd opac_5
 #### Check if the following files are up-to-date. The version v5.10.2 is used in this examples:
 * Makefile: https://raw.githubusercontent.com/scieloorg/opac_5/refs/tags/v5.10.2/Makefile
 * docker-compose.yml: https://raw.githubusercontent.com/scieloorg/opac_5/refs/tags/v5.10.2/docker-compose.yml
-* VERSION: https://raw.githubusercontent.com/scieloorg/opac_5/refs/tags/v5.10.2/VERSION
+
+#### Update the version in VERSION file:
+Change it to the version to be update.
 
 #### Get the latest Docker image by running this command:
 
