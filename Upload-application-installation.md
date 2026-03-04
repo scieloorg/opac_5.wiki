@@ -1,5 +1,5 @@
 _Translation: Lilian Calò, 04-Mar-2024_
-Update: Development team, 24-May-2025
+Update: Development team, 04-Mar-2026
 
 Back to [Table of Contents](https://github.com/scieloorg/opac_5/wiki/HOME-%E2%80%90-SciELO-Publishing-Platform-Guide)
 
@@ -52,10 +52,10 @@ sudo chmod 775 -R .
 
 ## Configuration
 ### E-mail service configuration
-Create the file .envs/.production/.django, using as a model https://github.com/scieloorg/scms-upload/blob/main/.envs/.production/.django, and completing the variables in the `EMAIL section`
+Create the file .envs/.production/.django, using as a model https://github.com/scieloorg/scms-upload/blob/main/.envs/.production-template/.django, and completing the variables in the `EMAIL section`
 
 ### Database configuration
-Create the file .envs/.production/.postgres, using as a model https://github.com/scieloorg/scms-upload/blob/main/.envs/.production/.postgres
+Create the file .envs/.production/.postgres, using as a model https://github.com/scieloorg/scms-upload/blob/main/.envs/.production-template/.postgres
 
 ## Build
 
