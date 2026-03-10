@@ -21,21 +21,20 @@ sudo dnf upgrade ca-certificates
 ```console
 sudo dnf config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
 ```
-
 ```console
 sudo dnf install docker-ce docker-ce-cli containerd.io docker-compose-plugin
 ```
-
 ```console
 sudo systemctl start docker
 ```
-
 ```console
 sudo systemctl enable docker
 ```
-
 ```console
 sudo usermod -aG docker $USER
+```
+```console
+newgrp docker
 ```
 
 4. wget installation
