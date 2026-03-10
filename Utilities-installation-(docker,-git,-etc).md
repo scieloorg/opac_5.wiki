@@ -43,7 +43,12 @@ sudo usermod -aG docker $USER
 sudo dnf install wget 
 ```
 
-5. Git installation 
+5. make installation
+```console
+sudo dnf install make
+```
+
+6. Git installation 
 ```console
 sudo dnf install git 
 ```
