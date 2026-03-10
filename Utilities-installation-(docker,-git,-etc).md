@@ -1,5 +1,5 @@
 _Translation: Lilian Calò, 04-Mar-2024_
-Update: Development team, 24-Set-2024
+Update: Development team, 10-Mar-2026
 
 Back to [Table of Contents](https://github.com/scieloorg/opac_5/wiki/HOME-%E2%80%90-SciELO-Publishing-Platform-Guide)
 
@@ -38,7 +38,12 @@ sudo systemctl enable docker
 sudo usermod -aG docker $USER
 ```
 
-4. Git installation 
+4. wget installation
+```console
+sudo dnf install wget 
+```
+
+5. Git installation 
 ```console
 sudo dnf install git 
 ```
