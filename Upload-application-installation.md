@@ -1,87 +1,55 @@
 _Translation: Lilian Calò, 04-Mar-2024_
-Update: Development team, 04-Mar-2026
+Update: Development team, 15-Apr-2026
 
 Back to [Table of Contents](https://github.com/scieloorg/opac_5/wiki/HOME-%E2%80%90-SciELO-Publishing-Platform-Guide)
 
 
 ## Installation
 1. It is recommended that you create a new user group and a specific user for the applications. Do not use the root user to avoid permission problems.
-2. Create a (new) folder called upload.
+2. Access the link https://github.com/scieloorg/scms-upload/releases to check the latest release. E.g.: v2.3.6
+3. Open a terminal and go to the directory where the Upload installation will be placed
 ```console
-mkdir upload 
+cd /opt
 ```
 
-3. Access the link https://github.com/scieloorg/scms-upload/releases to check the latest release. E.g.: v2.3.6
- 
-4. Open a terminal in the newly created folder and download the application upload from GitHub. 
+4. Download the Upload application installation script from GitHub. 
 
 ```console
-wget -O upload-v2.3.6.tar.gz https://github.com/scieloorg/scms-upload/archive/refs/tags/v2.3.6.tar.gz
+wget https://raw.githubusercontent.com/scieloorg/scms-upload/refs/tags/<release version>/install.sh
 ```
 
-5. Extract files from upload_latest.zip file
+5. Change the script file permission to execute
+
 ```console
-tar -xvf upload-v2.3.6.tar.gz
+sudo chmod +x ./install.sh
 ```
 
-6. After extracting from tar.gz file, a folder called scms-upload-v2.3.6 will be created
-
-7. Rename scms-upload-v2.3.6 to upload
+6. Execute the script with the version to install. In the example bellow, we use the version v2.3.6
 
 ```console
-mv scms-upload-2.3.6 upload
-
+sudo ./install.sh v2.3.6
 ```
 
-8. Enter the upload folder that was created after the clone:
-
-```console
-cd upload
+The result must be like this:
 ```
-
-9. Make sure that the folder has the appropriate group and user and guarantee read, write, and execute permissions for the group and user.
-
-```console
-sudo groupadd group
-```
-
-```console
-sudo chown -R user:group .
-sudo chmod 775 -R .
+NAME                           IMAGE                           COMMAND                  SERVICE        CREATED       STATUS          PORTS
+upload-celeryworker-1          infrascielo/upload:v2.3.6       "/entrypoint bash -o…"   celeryworker   3 weeks ago   Up 39 minutes   
+upload_production_celerybeat   infrascielo/upload:v2.3.6       "/entrypoint /start-…"   celerybeat     3 weeks ago   Up 39 minutes   
+upload_production_django       infrascielo/upload:v2.3.6       "/entrypoint /start"     django         3 weeks ago   Up 39 minutes   0.0.0.0:8000->8000/tcp, [::]:8000->8000/tcp
+upload_production_flower       infrascielo/upload:v2.3.6       "/entrypoint /start-…"   flower         3 weeks ago   Up 39 minutes   0.0.0.0:5555->5555/tcp, [::]:5555->5555/tcp
+upload_production_postgres     upload_production_postgres      "docker-entrypoint.s…"   postgres       3 weeks ago   Up 39 minutes   5432/tcp
+upload_production_redis        redis:6                         "docker-entrypoint.s…"   redis          3 weeks ago   Up 39 minutes   6379/tcp
 ```
 
 ## Configuration
-### E-mail service configuration
-Create the file .envs/.production/.django, using as a model https://github.com/scieloorg/scms-upload/blob/main/.envs/.production-template/.django, and completing the variables in the `EMAIL section`
+### Web Application Settings
+Check the settings and completing the variables in the `EMAIL section` in `/<application directory root>/upload/.envs/.production/.django`
 
-### Database configuration
-Create the file .envs/.production/.postgres, using as a model https://github.com/scieloorg/scms-upload/blob/main/.envs/.production-template/.postgres
-
-## Build
-
-Inside the upload folder, execute the following command to start the application using Docker and docker-compose, this command will upload the Upload application services: 
-
-```console
-docker login
-make build compose=production.yml
-```
-
-## Create tables in the database
-
-Create the tables in the databases
-```console
-make django_migrate compose=production.yml
-```
-## Create user account for administrative area
+### Create user account for administrative area
 
 Create the administrator user in the database: 
 ```console
 make django_createsuperuser compose=production.yml
-```
-
-## Initialize the application
-```console
-make up compose=production.yml
 ```
 
 Back to [Table of Contents](https://github.com/scieloorg/opac_5/wiki/HOME-%E2%80%90-SciELO-Publishing-Platform-Guide)
