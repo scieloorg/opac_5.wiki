@@ -1,6 +1,4 @@
 
-# Sincronização de notícias e press-releases (RQ Scheduler)
-
 O OPAC importa **notícias** (SciELO em Perspectiva) e **press-releases** a partir de feeds RSS e grava nas coleções Mongo `news` e `pressrelease`. A home e a página do periódico apenas **leem** esses documentos.
 
 Essa rotina substitui a DAG do Airflow `sync_external_content_to_website`.
