@@ -150,7 +150,7 @@ make sync_rss_news
 make sync_rss_press_releases
 ```
 
-Equivalente no container `opac_webapp`:
+Equivalente no container `opac-rq-worker-sync-external`:
 
 ```bash
 flask --app opac.app sync_rss_feeds
