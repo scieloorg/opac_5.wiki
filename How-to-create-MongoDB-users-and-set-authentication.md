@@ -2,7 +2,7 @@
 
 ## Create MongoDB Users
 
-1. Access MongoDB shell, using the command:
+1. Access OPAC_5 work dir and MongoDB shell, using the command:
 
 `docker compose exec opac_mongo mongosh admin`
 
