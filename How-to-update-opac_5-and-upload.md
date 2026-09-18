@@ -1,6 +1,11 @@
-Update: Technology team, 23-Feb-2026
+<sub>Update: Technology team, 18-Set-2026<sub>
 
 Back to [Home - SciELO Publishing Platform Guide](https://github.com/scieloorg/opac_5/wiki/HOME-%E2%80%90-SciELO-Publishing-Platform-Guide)
+
+- [How to update Opac_5](#how-to-update-opac_5)
+- [How to update Upload](#how-to-update-upload)
+
+***
 
 ## How to update Opac_5
 
@@ -85,6 +90,8 @@ Change it to the version to be update.
 ```console
 make update_webapp compose=docker-compose.yml
 ```
+
+***
 
 ## How to update Upload
 
