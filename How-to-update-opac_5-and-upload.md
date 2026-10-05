@@ -1,4 +1,4 @@
-<sub>Update: Technology team, 18-Set-2026<sub>
+<sub>Update: Technology team, Oct 05th 2026<sub>
 
 Back to [Home - SciELO Publishing Platform Guide](https://github.com/scieloorg/opac_5/wiki/HOME-%E2%80%90-SciELO-Publishing-Platform-Guide)
 
@@ -9,7 +9,14 @@ Back to [Home - SciELO Publishing Platform Guide](https://github.com/scieloorg/o
 
 ## How to update Opac_5
 
-## Update from version v5.9.7 or older - create a backup of SQLiteDB file
+- [Update from version v5.9.7 or older](#update-from-version-v5.9.7-or-older---create-a-backup-of-sqlitedb-file)
+- [How to create a backup of MongoBD before update](#how-to-create-a-backup-of-mongodb)
+- [Create OPAC_5 MongoDB credentials before update](https://github.com/scieloorg/opac_5/wiki/How-to-create-OPAC_5-MongoDB-users-and-set-authentication)
+- [OPAC_5 Web App update](#opac_5-web-app-update)
+
+***
+
+### Update from version v5.9.7 or older - create a backup of SQLiteDB file
 
 Before update the Opac_5, check if there is SQLiteDB file, `opac.sqlite`, in `data/` directory:
 
@@ -24,9 +31,9 @@ ls -la data/
 docker compose cp -a opac_webapp:/tmp/opac.sqlite /tmp/opac.sqlite
 ```
 
-## How to create a backup of MongoBD
+### How to create a backup of MongoDB
 
-### Before update the Opac_5, generate the backup of the MongoBD and SQLiteDB by running the command:
+#### Before update the Opac_5, generate the backup of the MongoBD and SQLiteDB by running the command:
 
 ```console
 make backup compose=docker-compose.yml
@@ -56,7 +63,7 @@ make restore compose=docker-compose.yml RESTORE_DATE=2025-03-28
 Look you can select the date to restore.
 
 
-### Scheduled daily backup
+#### Scheduled daily backup
 
 To ensure that your data is always available for any emergency and for restoration, it is possible to schedule it daily as a guarantee.
 
@@ -71,7 +78,7 @@ crontab -e
 Run daily at 2 AM. 
 
 
-### Opac_5 update
+### OPAC_5 Web App update
 
 #### Access the application folder where Upload was installed by running this command:
 ```console
