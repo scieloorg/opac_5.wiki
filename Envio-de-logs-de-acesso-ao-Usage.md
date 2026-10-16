@@ -1,6 +1,6 @@
 _Update: Development team, 16-Oct-2026_
 
-# Envio de logs de acesso ao Usage
+# Envio de logs de acesso ao [Usage](https://github.com/scieloorg/usage)
 
 O container `opac-log-shipper` só transporta logs de acesso já fechados para o bucket MinIO do Usage. Ele não altera bytes, compressão, nome nem a árvore `ano/Mês`. A rotação continua a cargo do Nginx ou do logrotate. A validação, o parsing e as métricas continuam no Usage.
 
